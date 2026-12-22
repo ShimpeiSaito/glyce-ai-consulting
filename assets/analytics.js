@@ -1,7 +1,7 @@
 /* Google アナリティクス 4（GA4）
  * 測定ID（G-XXXXXXXXXX）を下に入れると計測が始まります。空のあいだは何も読み込みません。 */
 (function () {
-  var GA_MEASUREMENT_ID = '';
+  var GA_MEASUREMENT_ID = 'G-YLS6HS4WT1';
   if (!GA_MEASUREMENT_ID) return;
   var s = document.createElement('script');
   s.async = true;
