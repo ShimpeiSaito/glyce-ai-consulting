@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GLYCE AIコンサルティング｜経営とAIのコンサルティング</title>
+<meta name="description" content="GLYCEは、経営と事業の視点から業務を見直し、AIの導入計画づくりから開発、現場への定着までを一貫して支援するコンサルティング会社です。">
+<link rel="canonical" href="https://ai-consulting.glyce.jp/">
+<meta name="theme-color" content="#07070A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GLYCE AIコンサルティング">
+<meta property="og:title" content="GLYCE AIコンサルティング｜経営とAIのコンサルティング">
+<meta property="og:description" content="GLYCEは、経営と事業の視点から業務を見直し、AIの導入計画づくりから開発、現場への定着までを一貫して支援するコンサルティング会社です。">
+<meta property="og:url" content="https://ai-consulting.glyce.jp/">
+<meta property="og:image" content="https://ai-consulting.glyce.jp/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GLYCE AIコンサルティング｜経営とAIのコンサルティング">
+<meta name="twitter:description" content="GLYCEは、経営と事業の視点から業務を見直し、AIの導入計画づくりから開発、現場への定着までを一貫して支援するコンサルティング会社です。">
+<meta name="twitter:image" content="https://ai-consulting.glyce.jp/assets/og.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap">
+<script src="assets/analytics.js" defer></script>
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#07070A;color:#F2EFE9;font-family:'Zen Kaku Gothic New','Noto Sans JP',sans-serif;letter-spacing:.03em;-webkit-font-smoothing:antialiased}
+a{color:#F2EFE9}a:hover{color:#E5432A}
+.mi{font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',serif;font-weight:800;font-feature-settings:"palt";letter-spacing:.02em}
+.mo{font-family:'JetBrains Mono',monospace;letter-spacing:.14em}
+summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+.pm{transition:transform .4s}details[open] .pm{transform:rotate(45deg)}
+.rv{transition:opacity 1.1s cubic-bezier(.16,1,.3,1),transform 1.1s cubic-bezier(.16,1,.3,1),filter 1.1s}
+.rv.h{opacity:0;transform:translateY(40px)}
+.rv.rr.h{transform:translateX(70px)}
+.ph{clip-path:inset(0);transition:clip-path 1.5s cubic-bezier(.76,0,.24,1)}.ph.h{opacity:1;transform:none;filter:none;clip-path:inset(0 0 100% 0)}
+.pi{transition:transform 2.2s cubic-bezier(.16,1,.3,1)}.ph.h .pi{transform:scale(1.3)}
+.ph img{transform:translateY(var(--py,0px)) scale(1.16);will-change:transform}
+.sv{position:relative;transition:color .45s}
+.sv::before{content:"";position:absolute;inset:0;background:var(--ac);transform:scaleY(0);transform-origin:bottom;transition:transform .55s cubic-bezier(.16,1,.3,1)}
+.sv:hover::before{transform:scaleY(1)}.sv:hover{color:#07070A}.sv>*{position:relative}
+.sv .ar{transition:transform .45s cubic-bezier(.16,1,.3,1)}.sv:hover .ar{transform:translateX(14px) rotate(-45deg)}
+.cd{transition:transform .25s ease-out,background .3s;background-image:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(229,67,42,var(--o,0)),transparent 60%)}
+.ul{background:linear-gradient(currentColor,currentColor) left bottom/0 1px no-repeat;transition:background-size .45s}.ul:hover{background-size:100% 1px}
+.roll{transform:translateY(-80%);transition:transform 2s cubic-bezier(.7,0,.2,1) .5s}.rv.h .roll{transform:translateY(0)}
+.ln{display:block;overflow:hidden;padding-bottom:.12em;margin-bottom:-.12em}.in{display:block;transition:transform 1.3s cubic-bezier(.16,1,.3,1)}.ln+.ln .in{transition-delay:.12s}
+.rv.h .in{transform:translateY(115%)}
+.sv.rv{transition:opacity 1.1s cubic-bezier(.16,1,.3,1),transform 1.1s cubic-bezier(.16,1,.3,1),color .45s}.sv.rv.h{transform:translateX(-80px)}
+.rv .cd{transform-origin:top;transition:transform 1s cubic-bezier(.16,1,.3,1),background .3s}
+.pinbar{display:none}
+.pin{height:var(--ph)}
+.pin .pin-in{position:sticky;top:0;height:var(--vh);padding-top:0!important;padding-bottom:0!important;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.pin h2{font-size:clamp(28px,4vw,56px)!important}
+.pin .track{flex-wrap:nowrap!important;gap:0!important;margin-top:calc(var(--vh)*.03)!important;will-change:transform}
+.pin .panel{flex:0 0 min(78vw,960px)!important;border-top:0!important;padding:0 7vw 0 0!important;align-items:center;opacity:1!important;transform:none!important}
+.pin .kj{font-size:calc(var(--vh)*.44)!important}.pin .pt{font-size:clamp(26px,3vw,44px)!important}
+.pin .pinbar{display:block;margin-top:calc(var(--vh)*.05)}
+@keyframes dash{to{stroke-dashoffset:-16}}
+@keyframes blk{50%{opacity:.15}}
+@keyframes off{0%,25%{opacity:1}45%,100%{opacity:.14}}
+@keyframes glow{50%{background:rgba(229,67,42,.38)}}
+.fl2{stroke-dasharray:4 4;animation:dash 1s linear infinite}
+.tfx{display:none}
+.tf-on{height:var(--ph)}
+.tf-on .tf-in{position:sticky;top:0;height:var(--vh);padding-top:calc(var(--vh)*.13)!important;padding-bottom:0!important;overflow:hidden}
+.tf-on h2,.tf-on [data-tfb]{font-size:clamp(26px,3.2vw,46px)!important}
+.tf-on .stage{display:block!important;height:calc(var(--vh)*.36);min-height:240px}
+.tf-on .chip{position:absolute;left:var(--x);top:var(--y);width:15%;will-change:transform}
+.tf-on .tfx{display:flex}
+.tf-on .tfn{display:none}
+@keyframes run{from{left:0}to{left:100%}}
+@keyframes logup{to{transform:translateY(-50%)}}
+.cs .csn{transition:color .4s}.cs:hover .csn{color:#B32A08;-webkit-text-stroke-color:#B32A08}
+.lb{display:flex;align-items:center;gap:14px;font-size:11px;letter-spacing:.22em;color:#F2EFE9}
+.lb::before{content:"";flex:0 0 auto;width:32px;height:1px;background:var(--ac)}
+.lbk{color:#07070A}
+.mag{transition:transform .3s cubic-bezier(.16,1,.3,1)}
+@keyframes rise{from{transform:translateY(115%)}}
+@keyframes fade{from{opacity:0}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes mqr{from{transform:translateX(-50%)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+.mtag{display:none;font-family:'JetBrains Mono',monospace;font-weight:400;font-size:10px;letter-spacing:.14em;line-height:1.6;margin-bottom:4px}
+@media (max-width:899px){.nvl{display:none}[data-ind]{display:none!important}}
+@media (max-width:1023px){.flh{position:static!important}}
+@media (max-width:699px){[data-hero]{min-height:760px!important}[data-ind]{display:none!important}.org{padding:10px 6px!important;font-size:10px!important;letter-spacing:.04em!important}.cmph{display:none!important}.mtag{display:block}.cmr>div:first-child{flex-basis:100%!important;padding:20px 0 4px!important}.cmr>div+div{padding:8px 0!important}.cmr>div:last-child{padding-bottom:20px!important}}
+</style>
+</head>
+<body>
+<div data-root style="--gx: max(clamp(20px, 4vw, 56px), calc((100vw - 1360px) / 2)); --ac: #E5432A; overflow-x: clip; position: relative; isolation: isolate">
+
+<div data-bar aria-hidden="true" style="position: fixed; top: 0; left: 0; right: 0; height: 3px; background: var(--ac); transform: scaleX(0); transform-origin: left; z-index: 40"></div>
+<div data-cur aria-hidden="true" style="position: fixed; top: 0; left: 0; width: 18px; height: 18px; margin: -9px 0 0 -9px; border-radius: 50%; background: #fff; mix-blend-mode: difference; pointer-events: none; z-index: 50; opacity: 0; display: none"></div>
+
+<div data-ind class="mo" aria-hidden="true" style="position: fixed; left: var(--gx); bottom: 26px; z-index: 30; mix-blend-mode: difference; color: #fff; font-size: 11px; display: flex; align-items: center; gap: 12px; opacity: 0; transition: opacity .5s; pointer-events: none"><span data-secno>00 / 09</span><span style="width: 44px; height: 1px; background: #fff"></span><span data-secname>TOP</span></div>
+<div data-curtain aria-hidden="true" style="position: fixed; inset: 0; z-index: 60; background: var(--ac); color: #07070A; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; transform: translateY(101%); pointer-events: none"><div class="mo" style="font-size: 12px">( GLYCE )</div><div class="mi" style="font-size: clamp(56px, 13vw, 200px); line-height: 1" data-label>GLYCE</div></div>
+
+<header style="position: fixed; top: 0; left: 0; right: 0; z-index: 30; mix-blend-mode: difference">
+<div style="padding: 22px var(--gx); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 28px">
+<a href="#top" class="mo" style="font-weight: 700; font-size: 20px; letter-spacing: .3em; color: #fff; text-decoration: none">GLYCE</a>
+<nav class="mo" style="display: flex; flex-wrap: wrap; gap: 4px 30px; font-size: 12px">
+<a class="ul nvl" href="#position" style="color: #fff; text-decoration: none; padding: 14px 0">POSITION</a>
+<a class="ul nvl" href="#services" style="color: #fff; text-decoration: none; padding: 14px 0">SERVICE</a>
+<a class="ul nvl" href="#works" style="color: #fff; text-decoration: none; padding: 14px 0">WORKS</a>
+<a class="ul nvl" href="#strength" style="color: #fff; text-decoration: none; padding: 14px 0">WHY</a>
+<a class="ul nvl" href="#flow" style="color: #fff; text-decoration: none; padding: 14px 0">FLOW</a>
+<a href="#contact" style="color: #fff; text-decoration: none; border: 1px solid #fff; padding: 12px 20px; font-family: 'Zen Kaku Gothic New', sans-serif; font-weight: 700; letter-spacing: .12em">無料相談</a>
+</nav>
+</div>
+</header>
+
+<section id="top" data-hero style="position: relative; min-height: clamp(640px, 62vw, 900px); display: flex; flex-direction: column; justify-content: flex-end">
+<canvas data-cv aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"></canvas>
+<div class="mi" aria-hidden="true" style="position: absolute; right: clamp(16px, 4vw, 56px); top: 120px; writing-mode: vertical-rl; font-weight: 500; font-size: 14px; letter-spacing: .6em; color: #A9A6A0; animation: fade 2s 1s both">経営　×　人工知能</div>
+<div class="mo" aria-hidden="true" style="position: absolute; left: var(--gx); top: 120px; font-size: 11px; line-height: 2.1; color: #A9A6A0; animation: fade 2s 1s both">MANAGEMENT × AI CONSULTING</div>
+<div style="position: relative; padding: 0 var(--gx) clamp(36px, 5vw, 64px); display: flex; flex-direction: column; gap: clamp(20px, 3vw, 36px)">
+<h1 class="mi" style="margin: 0; font-size: clamp(34px, 7.2vw, 108px); line-height: 1.16; letter-spacing: .02em"><span style="display: inline-block; overflow: hidden; vertical-align: bottom"><span style="display: inline-block; animation: rise 1.3s .15s both cubic-bezier(.16,1,.3,1)">仕事を、</span></span><span style="display: inline-block; overflow: hidden; vertical-align: bottom"><span style="display: inline-block; animation: rise 1.3s .32s both cubic-bezier(.16,1,.3,1)"><span style="color: var(--ac)">再発明</span>する。</span></span></h1>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 48px; border-top: 1px solid rgba(242,239,233,.18); padding-top: clamp(18px, 2.4vw, 30px); animation: fade 1.6s .9s both">
+<p style="margin: 0; font-size: 16px; line-height: 2.1; color: #D6D2CA; max-width: 560px">GLYCEは、経営と事業の視点から業務を見直し、AIの導入計画づくりから開発、現場への定着までを一貫して支援するコンサルティング会社です。</p>
+<div style="display: flex; align-items: center; gap: 28px">
+<a class="mag" data-mag href="#contact" style="display: inline-flex; align-items: center; gap: 14px; background: var(--ac); color: #07070A; text-decoration: none; font-weight: 700; font-size: 15px; padding: 20px 30px; border-radius: 999px">無料で相談する<span aria-hidden="true">→</span></a>
+<div class="mo" aria-hidden="true" style="display: flex; align-items: center; gap: 12px; font-size: 11px; color: #A9A6A0">SCROLL<span style="display: block; width: 1px; height: 56px; background: #F2EFE9; animation: drop 2.2s infinite cubic-bezier(.7,0,.3,1)"></span></div>
+</div>
+</div>
+</div>
+</section>
+
+<div style="border-top: 1px solid rgba(242,239,233,.18); border-bottom: 1px solid rgba(242,239,233,.18); overflow: hidden; padding: 16px 0">
+<div class="mo" style="display: flex; width: max-content; animation: mq 46s linear infinite; font-size: 12px; color: #A9A6A0">
+<span style="padding: 0 26px; white-space: nowrap">CLAUDE<span style="color: var(--ac); padding-left: 52px">＋</span></span><span style="padding: 0 26px; white-space: nowrap">CHATGPT<span style="color: var(--ac); padding-left: 52px">＋</span></span><span style="padding: 0 26px; white-space: nowrap">GEMINI<span style="color: var(--ac); padding-left: 52px">＋</span></span><span style="padding: 0 26px; white-space: nowrap">GOOGLE WORKSPACE<span style="color: var(--ac); padding-left: 52px">＋</span></span><span style="padding: 0 26px; white-space: nowrap">SLACK<span style="color: var(--ac); padding-left: 52px">＋</span></span><span style="padding: 0 26px; white-space: nowrap">NOTION<span style="color: var(--ac); padding-left: 52px">＋</span></span><span style="padding: 0 26px; white-space: nowrap">LINE<span style="color: var(--ac); padding-left: 52px">＋</span></span><span style="padding: 0 26px; white-space: nowrap">INSTAGRAM<span style="color: var(--ac); padding-left: 52px">＋</span></span><span style="padding: 0 26px; white-space: nowrap">WEB<span style="color: var(--ac); padding-left: 52px">＋</span></span><span style="padding: 0 26px; white-space: nowrap">iOS / ANDROID<span style="color: var(--ac); padding-left: 52px">＋</span></span><span style="padding: 0 26px; white-space: nowrap">CLAUDE<span style="color: var(--ac); padding-left: 52px">＋</span></span><span style="padding: 0 26px; white-space: nowrap">CHATGPT<span style="color: var(--ac); padding-left: 52px">＋</span></span><span style="padding: 0 26px; white-space: nowrap">GEMINI<span style="color: var(--ac); padding-left: 52px">＋</span></span><span style="padding: 0 26px; white-space: nowrap">GOOGLE WORKSPACE<span style="color: var(--ac); padding-left: 52px">＋</span></span><span style="padding: 0 26px; white-space: nowrap">SLACK<span style="color: var(--ac); padding-left: 52px">＋</span></span><span style="padding: 0 26px; white-space: nowrap">NOTION<span style="color: var(--ac); padding-left: 52px">＋</span></span><span style="padding: 0 26px; white-space: nowrap">LINE<span style="color: var(--ac); padding-left: 52px">＋</span></span><span style="padding: 0 26px; white-space: nowrap">INSTAGRAM<span style="color: var(--ac); padding-left: 52px">＋</span></span><span style="padding: 0 26px; white-space: nowrap">WEB<span style="color: var(--ac); padding-left: 52px">＋</span></span><span style="padding: 0 26px; white-space: nowrap">iOS / ANDROID<span style="color: var(--ac); padding-left: 52px">＋</span></span>
+</div>
+</div>
+
+<section data-man style="position: relative; isolation: isolate; overflow: hidden; padding: clamp(110px, 14vw, 220px) var(--gx)">
+<div style="max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div class="mo lb">MANIFESTO</div>
+<div class="mi" style="font-size: clamp(26px, 4vw, 60px); line-height: 1.65; letter-spacing: .02em">
+<span data-w style="display: inline-block; transition: opacity .45s, transform .5s cubic-bezier(.16,1,.3,1), filter .45s; color: inherit">AIを</span><span data-w style="display: inline-block; transition: opacity .45s, transform .5s cubic-bezier(.16,1,.3,1), filter .45s; color: inherit">導入した</span><span data-w style="display: inline-block; transition: opacity .45s, transform .5s cubic-bezier(.16,1,.3,1), filter .45s; color: inherit">会社は、</span><span data-w style="display: inline-block; transition: opacity .45s, transform .5s cubic-bezier(.16,1,.3,1), filter .45s; color: inherit">増えた。</span><br><span data-w style="display: inline-block; transition: opacity .45s, transform .5s cubic-bezier(.16,1,.3,1), filter .45s; color: inherit">AIで</span><span data-w style="display: inline-block; transition: opacity .45s, transform .5s cubic-bezier(.16,1,.3,1), filter .45s; color: inherit">変わった</span><span data-w style="display: inline-block; transition: opacity .45s, transform .5s cubic-bezier(.16,1,.3,1), filter .45s; color: inherit">会社は、</span><span data-w style="display: inline-block; transition: opacity .45s, transform .5s cubic-bezier(.16,1,.3,1), filter .45s; color: inherit">まだ少ない。</span><br><span data-w style="display: inline-block; transition: opacity .45s, transform .5s cubic-bezier(.16,1,.3,1), filter .45s; color: inherit">足りないのは、</span><span data-w style="display: inline-block; transition: opacity .45s, transform .5s cubic-bezier(.16,1,.3,1), filter .45s; color: inherit">ツールではない。</span><br><span data-w style="display: inline-block; transition: opacity .45s, transform .5s cubic-bezier(.16,1,.3,1), filter .45s; color: inherit">業務を知り、</span><span data-w style="display: inline-block; transition: opacity .45s, transform .5s cubic-bezier(.16,1,.3,1), filter .45s; color: inherit">仕組みを</span><span data-w style="display: inline-block; transition: opacity .45s, transform .5s cubic-bezier(.16,1,.3,1), filter .45s; color: inherit">設計し、</span><span data-w style="display: inline-block; transition: opacity .45s, transform .5s cubic-bezier(.16,1,.3,1), filter .45s; color: inherit">動くものを</span><span data-w style="display: inline-block; transition: opacity .45s, transform .5s cubic-bezier(.16,1,.3,1), filter .45s; color: inherit">作りきる</span><span data-w style="display: inline-block; transition: opacity .45s, transform .5s cubic-bezier(.16,1,.3,1), filter .45s; color: inherit">「実装力」だ。</span><br><span data-w style="display: inline-block; transition: opacity .45s, transform .5s cubic-bezier(.16,1,.3,1), filter .45s; color: inherit">GLYCEは、</span><span data-w style="display: inline-block; transition: opacity .45s, transform .5s cubic-bezier(.16,1,.3,1), filter .45s; color: inherit">提案書で</span><span data-w style="display: inline-block; transition: opacity .45s, transform .5s cubic-bezier(.16,1,.3,1), filter .45s; color: inherit">終わらせない。</span><br><span data-w style="display: inline-block; transition: opacity .45s, transform .5s cubic-bezier(.16,1,.3,1), filter .45s; color: #E5432A">現場で</span><span data-w style="display: inline-block; transition: opacity .45s, transform .5s cubic-bezier(.16,1,.3,1), filter .45s; color: #E5432A">動く仕組みを、</span><span data-w style="display: inline-block; transition: opacity .45s, transform .5s cubic-bezier(.16,1,.3,1), filter .45s; color: #E5432A">納品する。</span>
+</div>
+</div>
+</section>
+
+<section id="position" style="position: relative; padding: 0 var(--gx) clamp(100px, 12vw, 180px)">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 32px 64px">
+<div class="rv" style="flex: 2 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<div class="mo lb">POSITION</div>
+<h2 class="mi" style="margin: 0; font-size: clamp(28px, 3.8vw, 56px); line-height: 1.45"><span class="ln"><span class="in">経営課題の整理から始める</span></span><span class="ln"><span class="in">AIコンサルティングです。</span></span></h2>
+</div>
+<p class="rv" style="flex: 1 1 360px; margin: 0; font-size: 16px; line-height: 2.2; color: #D6D2CA">GLYCEは、AIツールの導入だけを行う会社ではありません。どの業務にAIを使えば利益につながるのか、どこを人が担い、どこを仕組みに任せるのかを、経営コンサルティングと同じ視点で整理したうえで、AIの活用方法を設計します。</p>
+</div>
+<div class="rv ph" data-ph style="overflow: hidden; margin-top: clamp(40px, 5vw, 72px)"><div class="pi"><img src="assets/img/position.jpg" alt="会議室で資料を挟んで話し合う経営者とコンサルタント" style="display: block; width: 100%; height: clamp(220px, 36vw, 560px); object-fit: cover"></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 32px 48px; margin-top: clamp(40px, 5vw, 72px)">
+<div class="rv" style="flex: 1 1 280px; min-width: 0; border-top: 1px solid rgba(242,239,233,.3); padding-top: 26px; display: flex; flex-direction: column; gap: 12px; transition-delay: 0s"><div class="mo lb">01 ／ 経営の目線</div><h3 class="mi" style="margin: 0; font-size: 26px">利益につながる業務を見極めます</h3><p style="margin: 0; font-size: 15px; line-height: 2.05; color: #D6D2CA">売上・原価・人件費の構造をもとに、AIを導入すべき業務と、導入しなくてもよい業務を切り分けます。</p></div><div class="rv" style="flex: 1 1 280px; min-width: 0; border-top: 1px solid rgba(242,239,233,.3); padding-top: 26px; display: flex; flex-direction: column; gap: 12px; transition-delay: 0.12s"><div class="mo lb">02 ／ 事業の目線</div><h3 class="mi" style="margin: 0; font-size: 26px">事業の成長から逆算して設計します</h3><p style="margin: 0; font-size: 15px; line-height: 2.05; color: #D6D2CA">効率化によって生まれた時間と人員を、どの事業の成長に振り向けるかまで設計します。</p></div><div class="rv" style="flex: 1 1 280px; min-width: 0; border-top: 1px solid rgba(242,239,233,.3); padding-top: 26px; display: flex; flex-direction: column; gap: 12px; transition-delay: 0.24s"><div class="mo lb">03 ／ 現場の目線</div><h3 class="mi" style="margin: 0; font-size: 26px">現場の業務を一つずつ確認します</h3><p style="margin: 0; font-size: 15px; line-height: 2.05; color: #D6D2CA">現場の業務を一つひとつ棚卸しし、実際に動く仕組みに落とし込みます。</p></div>
+</div>
+<div class="rv" style="margin-top: clamp(48px, 6vw, 88px); border-top: 1px solid rgba(242,239,233,.3)">
+<div class="cmph" style="display: flex; flex-wrap: wrap; border-bottom: 1px solid rgba(242,239,233,.3)"><div style="flex: 0 0 120px"></div><div class="mo" style="flex: 1 1 220px; padding: 16px 20px 16px 0; font-size: 11px; color: #A9A6A0">一般的なAI導入支援</div><div class="mo" style="flex: 1.3 1 260px; padding: 16px 0; font-size: 11px; color: var(--ac)">GLYCE</div></div>
+<div class="rv rr cmr" style="display: flex; flex-wrap: wrap; border-bottom: 1px solid rgba(242,239,233,.2); transition-delay: 0.00s"><div class="mo" style="flex: 0 0 120px; padding: 20px 0; font-size: 12px; color: #A9A6A0">起点</div><div style="flex: 1 1 220px; padding: 20px 20px 20px 0; font-size: 15px; line-height: 1.9; color: #A9A6A0"><span class="mtag">一般的なAI導入支援</span>どのツールを入れるか</div><div class="mi" style="flex: 1.3 1 260px; padding: 20px 0; font-size: 19px; line-height: 1.7; font-weight: 500"><span class="mtag" style="color: var(--ac)">GLYCE</span>どの経営課題を解くか</div></div><div class="rv rr cmr" style="display: flex; flex-wrap: wrap; border-bottom: 1px solid rgba(242,239,233,.2); transition-delay: 0.12s"><div class="mo" style="flex: 0 0 120px; padding: 20px 0; font-size: 12px; color: #A9A6A0">指標</div><div style="flex: 1 1 220px; padding: 20px 20px 20px 0; font-size: 15px; line-height: 1.9; color: #A9A6A0"><span class="mtag">一般的なAI導入支援</span>利用率・研修の受講数</div><div class="mi" style="flex: 1.3 1 260px; padding: 20px 0; font-size: 19px; line-height: 1.7; font-weight: 500"><span class="mtag" style="color: var(--ac)">GLYCE</span>利益・工数・売上への効果</div></div><div class="rv rr cmr" style="display: flex; flex-wrap: wrap; border-bottom: 1px solid rgba(242,239,233,.2); transition-delay: 0.24s"><div class="mo" style="flex: 0 0 120px; padding: 20px 0; font-size: 12px; color: #A9A6A0">成果物</div><div style="flex: 1 1 220px; padding: 20px 20px 20px 0; font-size: 15px; line-height: 1.9; color: #A9A6A0"><span class="mtag">一般的なAI導入支援</span>提案書と研修</div><div class="mi" style="flex: 1.3 1 260px; padding: 20px 0; font-size: 19px; line-height: 1.7; font-weight: 500"><span class="mtag" style="color: var(--ac)">GLYCE</span>動く仕組みと、数字の変化</div></div><div class="rv rr cmr" style="display: flex; flex-wrap: wrap; border-bottom: 1px solid rgba(242,239,233,.2); transition-delay: 0.36s"><div class="mo" style="flex: 0 0 120px; padding: 20px 0; font-size: 12px; color: #A9A6A0">関わり方</div><div style="flex: 1 1 220px; padding: 20px 20px 20px 0; font-size: 15px; line-height: 1.9; color: #A9A6A0"><span class="mtag">一般的なAI導入支援</span>導入したら終わり</div><div class="mi" style="flex: 1.3 1 260px; padding: 20px 0; font-size: 19px; line-height: 1.7; font-weight: 500"><span class="mtag" style="color: var(--ac)">GLYCE</span>経営会議に並走し、改善を続ける</div></div>
+</div>
+</section>
+
+<section id="transform" data-tf>
+<div class="tf-in" style="box-sizing: border-box; padding: 0 var(--gx) clamp(100px, 12vw, 180px); display: flex; flex-direction: column; gap: clamp(28px, 4vw, 52px)">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 40px">
+<div style="display: flex; flex-direction: column; gap: 22px">
+<div class="mo lb">TRANSFORMATION</div>
+<div style="position: relative">
+<h2 class="mi" data-tfa style="margin: 0; font-size: clamp(28px, 3.8vw, 56px); line-height: 1.45">導入後は、業務の多くを仕組みが担当します。</h2>
+<div class="mi" data-tfb aria-hidden="true" style="position: absolute; left: 0; top: 0; white-space: nowrap; font-size: clamp(28px, 3.8vw, 56px); line-height: 1.45; color: #A9A6A0; opacity: 0">導入前は、業務の多くが手作業です。</div>
+</div>
+</div>
+<div class="mo" style="display: flex; align-items: center; gap: 14px; font-size: 11px; padding-bottom: 14px"><span style="color: #A9A6A0">BEFORE</span><span style="display: block; position: relative; width: clamp(80px, 14vw, 240px); height: 1px; background: rgba(242,239,233,.3)"><span data-tfbar style="position: absolute; left: 0; right: 0; top: -1px; height: 3px; background: var(--ac); transform-origin: left"></span></span><span style="color: var(--ac)">AFTER</span></div>
+</div>
+<div class="stage" data-stage style="position: relative; display: flex; flex-wrap: wrap; gap: 10px">
+<div class="chip" data-chip style="--x: 0%; --y: 2%; flex: 1 1 160px; box-sizing: border-box; border: 1px solid var(--ac); background: #07070A; padding: 14px 14px; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 8px; white-space: nowrap"><span>請求書発行</span><span class="mo" style="font-size: 10px; letter-spacing: .04em; color: var(--ac)">自動</span></div>
+<div class="chip" data-chip style="--x: 16.5%; --y: 2%; flex: 1 1 160px; box-sizing: border-box; border: 1px solid var(--ac); background: #07070A; padding: 14px 14px; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 8px; white-space: nowrap"><span>経費精算</span><span class="mo" style="font-size: 10px; letter-spacing: .04em; color: var(--ac)">自動</span></div>
+<div class="chip" data-chip style="--x: 33%; --y: 2%; flex: 1 1 160px; box-sizing: border-box; border: 1px solid var(--ac); background: #07070A; padding: 14px 14px; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 8px; white-space: nowrap"><span>日次レポート</span><span class="mo" style="font-size: 10px; letter-spacing: .04em; color: var(--ac)">自動</span></div>
+<div class="chip" data-chip style="--x: 49.5%; --y: 2%; flex: 1 1 160px; box-sizing: border-box; border: 1px solid var(--ac); background: #07070A; padding: 14px 14px; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 8px; white-space: nowrap"><span>問い合わせ対応</span><span class="mo" style="font-size: 10px; letter-spacing: .04em; color: var(--ac)">自動</span></div>
+<div class="chip" data-chip style="--x: 0%; --y: 37%; flex: 1 1 160px; box-sizing: border-box; border: 1px solid var(--ac); background: #07070A; padding: 14px 14px; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 8px; white-space: nowrap"><span>営業リスト作成</span><span class="mo" style="font-size: 10px; letter-spacing: .04em; color: var(--ac)">自動</span></div>
+<div class="chip" data-chip style="--x: 16.5%; --y: 37%; flex: 1 1 160px; box-sizing: border-box; border: 1px solid var(--ac); background: #07070A; padding: 14px 14px; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 8px; white-space: nowrap"><span>提案書作成</span><span class="mo" style="font-size: 10px; letter-spacing: .04em; color: var(--ac)">自動</span></div>
+<div class="chip" data-chip style="--x: 33%; --y: 37%; flex: 1 1 160px; box-sizing: border-box; border: 1px solid var(--ac); background: #07070A; padding: 14px 14px; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 8px; white-space: nowrap"><span>議事録</span><span class="mo" style="font-size: 10px; letter-spacing: .04em; color: var(--ac)">自動</span></div>
+<div class="chip" data-chip style="--x: 49.5%; --y: 37%; flex: 1 1 160px; box-sizing: border-box; border: 1px solid var(--ac); background: #07070A; padding: 14px 14px; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 8px; white-space: nowrap"><span>進行管理</span><span class="mo" style="font-size: 10px; letter-spacing: .04em; color: var(--ac)">自動</span></div>
+<div class="chip" data-chip style="--x: 0%; --y: 72%; flex: 1 1 160px; box-sizing: border-box; border: 1px solid var(--ac); background: #07070A; padding: 14px 14px; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 8px; white-space: nowrap"><span>SNS投稿</span><span class="mo" style="font-size: 10px; letter-spacing: .04em; color: var(--ac)">自動</span></div>
+<div class="chip" data-chip style="--x: 16.5%; --y: 72%; flex: 1 1 160px; box-sizing: border-box; border: 1px solid var(--ac); background: #07070A; padding: 14px 14px; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 8px; white-space: nowrap"><span>修正チェック</span><span class="mo" style="font-size: 10px; letter-spacing: .04em; color: var(--ac)">自動</span></div>
+<div class="chip" data-chip style="--x: 33%; --y: 72%; flex: 1 1 160px; box-sizing: border-box; border: 1px solid var(--ac); background: #07070A; padding: 14px 14px; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 8px; white-space: nowrap"><span>見積作成</span><span class="mo" style="font-size: 10px; letter-spacing: .04em; color: var(--ac)">自動</span></div>
+<div class="chip" data-chip style="--x: 49.5%; --y: 72%; flex: 1 1 160px; box-sizing: border-box; border: 1px solid var(--ac); background: #07070A; padding: 14px 14px; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: space-between; gap: 8px; white-space: nowrap"><span>データ集計</span><span class="mo" style="font-size: 10px; letter-spacing: .04em; color: var(--ac)">自動</span></div>
+<div class="tfx" data-tl aria-hidden="true" style="position: absolute; left: 64.5%; top: calc(2% + 24px); width: 7.5%; height: 1px; background: var(--ac); transform-origin: left"></div>
+<div class="tfx" data-tl aria-hidden="true" style="position: absolute; left: 64.5%; top: calc(37% + 24px); width: 7.5%; height: 1px; background: var(--ac); transform-origin: left"></div>
+<div class="tfx" data-tl aria-hidden="true" style="position: absolute; left: 64.5%; top: calc(72% + 24px); width: 7.5%; height: 1px; background: var(--ac); transform-origin: left"></div>
+<div class="tfx" data-tl data-v="1" aria-hidden="true" style="position: absolute; left: 72%; top: calc(2% + 24px); width: 1px; height: 70%; background: var(--ac); transform-origin: center"></div>
+<div class="tfx" data-tl aria-hidden="true" style="position: absolute; left: 72%; top: calc(37% + 24px); width: 8%; height: 1px; background: var(--ac); transform-origin: left"></div>
+<div class="tfx" data-core aria-hidden="true" style="position: absolute; left: 80%; top: calc(37% + 24px - 75px); width: 150px; height: 150px; border-radius: 50%; border: 1px solid var(--ac); background: #07070A; flex-direction: column; align-items: center; justify-content: center; gap: 4px"><div class="mi" style="font-size: 44px; line-height: 1">AI</div><div class="mo" style="font-size: 9px; color: var(--ac)">仕組み</div></div>
+</div>
+<p style="margin: 0; font-size: 16px; line-height: 2.2; color: #D6D2CA; max-width: 680px">担当者に依存していた手作業の業務を、一つずつ仕組みに置き換えていきます。業務の流れが整うと人員の配置を見直せるようになり、事業全体の進め方が変わります。</p>
+</div>
+</section>
+
+<div data-skew aria-hidden="true" style="padding: 10px 0 clamp(60px, 8vw, 120px); display: flex; flex-direction: column; gap: 6px">
+<div class="mi" style="display: flex; width: max-content; animation: mq 40s linear infinite; font-size: clamp(64px, 11vw, 172px); line-height: 1.1; color: transparent; -webkit-text-stroke: 1px #F2EFE9; white-space: nowrap"><span style="padding-right: .4em">MANAGEMENT — STRATEGY — AUTOMATION — EXECUTION —</span><span style="padding-right: .4em">MANAGEMENT — STRATEGY — AUTOMATION — EXECUTION —</span></div>
+<div class="mi" style="display: flex; width: max-content; animation: mqr 52s linear infinite; font-size: clamp(64px, 11vw, 172px); line-height: 1.2; white-space: nowrap"><span style="padding-right: .4em">経営を診る<span style="color: var(--ac)">／</span>事業を設計する<span style="color: var(--ac)">／</span>実装する<span style="color: var(--ac)">／</span>育てる<span style="color: var(--ac)">／</span></span><span style="padding-right: .4em">経営を診る<span style="color: var(--ac)">／</span>事業を設計する<span style="color: var(--ac)">／</span>実装する<span style="color: var(--ac)">／</span>育てる<span style="color: var(--ac)">／</span></span></div>
+</div>
+
+<section id="services" style="position: relative; padding: clamp(60px, 8vw, 120px) var(--gx) clamp(100px, 12vw, 180px)">
+<div class="rv" style="position: relative; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 40px; margin-bottom: clamp(40px, 5vw, 72px)">
+<div style="display: flex; flex-direction: column; gap: 22px"><div class="mo lb">SERVICE — 01/04</div><h2 class="mi" style="margin: 0; font-size: clamp(28px, 3.8vw, 56px); line-height: 1.45"><span class="ln"><span class="in">四つのサービスで</span></span><span class="ln"><span class="in">導入から定着まで支援します。</span></span></h2></div>
+<p style="margin: 0; max-width: 380px; font-size: 15px; line-height: 2.1; color: #D6D2CA">経営課題の整理から、開発、自動化、人材育成までを一つのチームで担当します。</p>
+</div>
+<div class="rv ph" data-ph style="overflow: hidden; position: relative; margin-bottom: clamp(40px, 5vw, 72px)"><div class="pi"><img src="assets/img/service.jpg" alt="窓辺の会議室でホワイトボードを囲んで打ち合わせをするチーム" style="display: block; width: 100%; height: clamp(220px, 36vw, 560px); object-fit: cover"></div></div>
+<div style="position: relative; border-top: 1px solid rgba(242,239,233,.3)">
+<div class="sv rv" style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 40px; padding: clamp(28px, 3.4vw, 48px) clamp(12px, 2vw, 28px); border-bottom: 1px solid rgba(242,239,233,.3)"><div class="mo" style="font-size: 13px; width: 48px">01</div><h3 class="mi" style="margin: 0; flex: 1 1 380px; font-size: clamp(24px, 3vw, 44px); line-height: 1.35; white-space: nowrap">AI経営コンサルティング</h3><div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; font-size: 15px; line-height: 2">経営課題と事業のKPIをもとに、どの業務にAIを導入すれば利益につながるかを設計します。投資判断から導入計画、現場への定着まで継続して支援します。Claudeをはじめとする各種AIツールの使い方や、活用の広げ方もお伝えします。常駐・出向での支援も可能です。</p><div class="mo" style="font-size: 11px">経営課題の整理 ／ 投資対効果の設計 ／ 常駐・並走支援</div></div><div class="ar" aria-hidden="true" style="font-size: 30px; line-height: 1">→</div></div>
+<div class="sv rv" style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 40px; padding: clamp(28px, 3.4vw, 48px) clamp(12px, 2vw, 28px); border-bottom: 1px solid rgba(242,239,233,.3)"><div class="mo" style="font-size: 13px; width: 48px">02</div><h3 class="mi" style="margin: 0; flex: 1 1 380px; font-size: clamp(24px, 3vw, 44px); line-height: 1.35; white-space: nowrap">受託開発</h3><div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; font-size: 15px; line-height: 2">Webサービスやスマートフォンアプリの開発に対応します。一般的なシステム開発からAIを組み込んだ開発まで、企画・設計・開発・運用を一つのチームで担当します。</p><div class="mo" style="font-size: 11px">WEB ／ iOS・ANDROID ／ AI開発</div></div><div class="ar" aria-hidden="true" style="font-size: 30px; line-height: 1">→</div></div>
+<div class="sv rv" style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 40px; padding: clamp(28px, 3.4vw, 48px) clamp(12px, 2vw, 28px); border-bottom: 1px solid rgba(242,239,233,.3)"><div class="mo" style="font-size: 13px; width: 48px">03</div><h3 class="mi" style="margin: 0; flex: 1 1 380px; font-size: clamp(24px, 3vw, 44px); line-height: 1.35; white-space: nowrap">専用自動化ツール開発</h3><div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; font-size: 15px; line-height: 2">貴社の業務フローに合わせた、専用の業務効率化・自動化ツールを開発します。費用対効果を確認したうえで設計し、納品後の保守・改善まで担当します。</p><div class="mo" style="font-size: 11px">オリジナル設計 ／ 既存ツール連携 ／ 保守・改善</div></div><div class="ar" aria-hidden="true" style="font-size: 30px; line-height: 1">→</div></div>
+<div class="sv rv" style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 40px; padding: clamp(28px, 3.4vw, 48px) clamp(12px, 2vw, 28px); border-bottom: 1px solid rgba(242,239,233,.3)"><div class="mo" style="font-size: 13px; width: 48px">04</div><h3 class="mi" style="margin: 0; flex: 1 1 380px; font-size: clamp(24px, 3vw, 44px); line-height: 1.35; white-space: nowrap">AIコーチング</h3><div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; font-size: 15px; line-height: 2">経営者・担当者・チームそれぞれに合わせて、AIを実務で活用するための指導を行います。社内だけで運用を続けられる状態を目指します。</p><div class="mo" style="font-size: 11px">個別指導 ／ チーム研修 ／ 内製化支援</div></div><div class="ar" aria-hidden="true" style="font-size: 30px; line-height: 1">→</div></div>
+</div>
+</section>
+
+<section id="works" data-burst style="position: relative; overflow: hidden; background: #F2EFE9; color: #07070A; padding: clamp(100px, 12vw, 180px) var(--gx)">
+<div class="rv" style="position: relative; display: flex; flex-direction: column; gap: 22px">
+<div class="mo lb lbk">WORKS — 02/04</div>
+<h2 class="mi" style="margin: 0; font-size: clamp(28px, 3.8vw, 56px); line-height: 1.45"><span class="ln"><span class="in">実際に稼働している</span></span><span class="ln"><span class="in">仕組みをご紹介します。</span></span></h2>
+</div>
+<div class="rv" data-count style="margin-top: clamp(40px, 6vw, 90px); border-top: 1px solid #07070A; border-bottom: 1px solid #07070A; padding: clamp(24px, 3vw, 44px) 0; display: flex; flex-wrap: wrap; align-items: center; gap: 24px 64px">
+<div class="mi" aria-label="10名から1名へ" style="font-size: clamp(84px, 18.5vw, 300px); line-height: 1; white-space: nowrap; letter-spacing: -.02em"><span aria-hidden="true" style="display: inline-block; height: 1em; line-height: 1; vertical-align: top">10</span><span aria-hidden="true" style="font-size: .32em; padding: 0 .28em; color: #B32A08; display: inline-block; height: 3.1em; line-height: 3.1; vertical-align: top">→</span><span aria-hidden="true" style="display: inline-block; height: 1em; overflow: hidden; vertical-align: top; color: #B32A08"><span class="roll" style="display: flex; flex-direction: column"><span style="height: 1em; line-height: 1">9</span><span style="height: 1em; line-height: 1">7</span><span style="height: 1em; line-height: 1">5</span><span style="height: 1em; line-height: 1">3</span><span style="height: 1em; line-height: 1">1</span></span></span></div>
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 16px">
+<div aria-hidden="true" style="display: flex; flex-wrap: wrap; gap: 8px; color: #07070A"><svg viewBox="0 0 20 34" width="20" height="34" fill="currentColor" style="color: #B32A08"><circle cx="10" cy="7" r="6"/><path d="M0 34V24a10 10 0 0120 0v10z"/></svg><svg viewBox="0 0 20 34" width="20" height="34" fill="currentColor" style="opacity: .14"><circle cx="10" cy="7" r="6"/><path d="M0 34V24a10 10 0 0120 0v10z"/></svg><svg viewBox="0 0 20 34" width="20" height="34" fill="currentColor" style="opacity: .14"><circle cx="10" cy="7" r="6"/><path d="M0 34V24a10 10 0 0120 0v10z"/></svg><svg viewBox="0 0 20 34" width="20" height="34" fill="currentColor" style="opacity: .14"><circle cx="10" cy="7" r="6"/><path d="M0 34V24a10 10 0 0120 0v10z"/></svg><svg viewBox="0 0 20 34" width="20" height="34" fill="currentColor" style="opacity: .14"><circle cx="10" cy="7" r="6"/><path d="M0 34V24a10 10 0 0120 0v10z"/></svg><svg viewBox="0 0 20 34" width="20" height="34" fill="currentColor" style="opacity: .14"><circle cx="10" cy="7" r="6"/><path d="M0 34V24a10 10 0 0120 0v10z"/></svg><svg viewBox="0 0 20 34" width="20" height="34" fill="currentColor" style="opacity: .14"><circle cx="10" cy="7" r="6"/><path d="M0 34V24a10 10 0 0120 0v10z"/></svg><svg viewBox="0 0 20 34" width="20" height="34" fill="currentColor" style="opacity: .14"><circle cx="10" cy="7" r="6"/><path d="M0 34V24a10 10 0 0120 0v10z"/></svg><svg viewBox="0 0 20 34" width="20" height="34" fill="currentColor" style="opacity: .14"><circle cx="10" cy="7" r="6"/><path d="M0 34V24a10 10 0 0120 0v10z"/></svg><svg viewBox="0 0 20 34" width="20" height="34" fill="currentColor" style="opacity: .14"><circle cx="10" cy="7" r="6"/><path d="M0 34V24a10 10 0 0120 0v10z"/></svg></div>
+<div class="mo" style="font-size: 12px">CASE 01 ／ バックオフィス部門</div>
+<h3 class="mi" style="margin: 0; font-size: clamp(24px, 2.8vw, 40px); line-height: 1.45">バックオフィス業務を<br>自動化しました</h3>
+<p style="margin: 0; font-size: 16px; line-height: 2.1; color: #33312D; max-width: 460px">10名で担当していた業務を、1名で運用できる体制を実現しました。</p>
+</div>
+</div>
+<div class="rv ph" data-ph style="overflow: hidden; margin-top: 18px"><div class="pi"><img src="assets/img/case01.jpg" alt="夕方のオフィスで、空席が並ぶなか1人だけが作業している" style="display: block; width: 100%; height: clamp(220px, 36vw, 560px); object-fit: cover"></div></div>
+<div style="margin: clamp(60px, 8vw, 120px) calc(-1 * var(--gx)) 0; background: #07070A; color: #F2EFE9; padding: clamp(64px, 9vw, 140px) var(--gx); display: flex; flex-direction: column; gap: clamp(36px, 5vw, 72px)">
+<div class="rv" style="display: flex; flex-direction: column; gap: 26px">
+<div class="mo lb">FLAGSHIP ／ CASE 02</div>
+<h3 class="mi" style="margin: 0; font-size: clamp(30px, 5.2vw, 84px); line-height: 1.35"><span class="ln"><span class="in">AI社員だけの部署を</span></span><span class="ln"><span class="in">貴社専用で設計します。</span></span></h3>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px 64px">
+<p class="mi rv" style="flex: 1 1 320px; margin: 0; font-size: clamp(22px, 2.6vw, 36px); line-height: 1.6">採用を増やさずに、<br>組織の処理能力を高められます。</p>
+<p class="rv" style="flex: 1.4 1 420px; margin: 0; font-size: 16px; line-height: 2.2; color: #D6D2CA">部門長から担当者までの役割をAIエージェントが担う「AI自律型組織」を、貴社の業務に合わせて設計・構築します。AIが業務を進め、人が監視と最終判断を行う体制です。大手企業が導入を始めているこの仕組みを、当社はシステム開発会社向けにすでに構築した実績があります。</p>
+</div>
+<div class="rv ph" data-ph style="overflow: hidden"><div class="pi"><img src="assets/img/flagship.jpg" alt="デスクでコーヒーを片手に、2枚のモニターの管理画面を見守る人" style="display: block; width: 100%; height: clamp(240px, 40vw, 620px); object-fit: cover"></div></div>
+<div class="rv" style="display: flex; flex-wrap: wrap; gap: 18px">
+<div aria-hidden="true" style="flex: 2 1 520px; min-width: 0; border: 1px solid rgba(242,239,233,.25); padding: clamp(24px, 3vw, 44px); display: flex; flex-wrap: wrap; align-items: center; gap: 24px 0"><div style="flex: 3 1 380px; min-width: 0; display: flex; flex-direction: column; align-items: center"><div class="mo org" style="border: 1px solid #E5432A; padding: 12px 18px; font-size: 12px; white-space: nowrap; text-align: center">AI部門長</div><div style="width: 1px; height: 22px; background: #E5432A"></div><div style="width: 67%; height: 1px; background: #E5432A"></div><div style="width: 100%; display: flex"><div style="flex: 1; display: flex; flex-direction: column; align-items: center"><div style="width: 1px; height: 22px; background: #E5432A"></div><div class="mo org" style="border: 1px solid #E5432A; padding: 12px 18px; font-size: 12px; white-space: nowrap; text-align: center">AIマネージャー</div><div style="width: 1px; height: 22px; background: #E5432A"></div><div style="display: flex; gap: 7px"><div style="width: 26px; height: 26px; border: 1px solid #E5432A; border-radius: 50%"></div><div style="width: 26px; height: 26px; border: 1px solid #E5432A; border-radius: 50%"></div><div style="width: 26px; height: 26px; border: 1px solid #E5432A; border-radius: 50%"></div></div></div><div style="flex: 1; display: flex; flex-direction: column; align-items: center"><div style="width: 1px; height: 22px; background: #E5432A"></div><div class="mo org" style="border: 1px solid #E5432A; padding: 12px 18px; font-size: 12px; white-space: nowrap; text-align: center">AIマネージャー</div><div style="width: 1px; height: 22px; background: #E5432A"></div><div style="display: flex; gap: 7px"><div style="width: 26px; height: 26px; border: 1px solid #E5432A; border-radius: 50%"></div><div style="width: 26px; height: 26px; border: 1px solid #E5432A; border-radius: 50%"></div><div style="width: 26px; height: 26px; border: 1px solid #E5432A; border-radius: 50%"></div></div></div><div style="flex: 1; display: flex; flex-direction: column; align-items: center"><div style="width: 1px; height: 22px; background: #E5432A"></div><div class="mo org" style="border: 1px solid #E5432A; padding: 12px 18px; font-size: 12px; white-space: nowrap; text-align: center">AIマネージャー</div><div style="width: 1px; height: 22px; background: #E5432A"></div><div style="display: flex; gap: 7px"><div style="width: 26px; height: 26px; border: 1px solid #E5432A; border-radius: 50%"></div><div style="width: 26px; height: 26px; border: 1px solid #E5432A; border-radius: 50%"></div><div style="width: 26px; height: 26px; border: 1px solid #E5432A; border-radius: 50%"></div></div></div></div><div class="mo" style="font-size: 10px; color: #A9A6A0; margin-top: 14px">AI社員</div></div><div style="flex: 0 1 70px; height: 1px; border-top: 1px dashed #F2EFE9; min-width: 30px"></div><div style="flex: 1 1 170px; border: 1px dashed #F2EFE9; padding: 20px; display: flex; flex-direction: column; align-items: center; gap: 10px"><svg viewBox="0 0 48 28" width="56" height="32" fill="none" stroke="#F2EFE9" stroke-width="1.4"><path d="M2 14C10 3 38 3 46 14C38 25 10 25 2 14z"/><circle cx="24" cy="14" r="6" fill="#E5432A" stroke="none"/></svg><div class="mo" style="font-size: 11px; text-align: center; line-height: 1.9">HUMAN<br>監視・最終判断</div></div></div>
+<div aria-hidden="true" style="flex: 1 1 300px; min-width: 0; border: 1px solid rgba(242,239,233,.25); padding: 22px 24px; display: flex; flex-direction: column; gap: 6px"><div class="mo" style="display: flex; justify-content: space-between; font-size: 10px; color: #A9A6A0; padding-bottom: 12px; border-bottom: 1px solid rgba(242,239,233,.25)"><span>仕事の流れ</span></div><div><div><div style="display: flex; gap: 14px; padding: 13px 0; border-bottom: 1px solid rgba(242,239,233,.14)"><span class="mo" style="flex: 0 0 104px; font-size: 10px; letter-spacing: .04em; color: #E5432A; padding-top: 3px">AI部門長</span><span style="font-size: 13px; line-height: 1.6">今週の優先業務を各マネージャーへ配分</span></div><div style="display: flex; gap: 14px; padding: 13px 0; border-bottom: 1px solid rgba(242,239,233,.14)"><span class="mo" style="flex: 0 0 104px; font-size: 10px; letter-spacing: .04em; color: #E5432A; padding-top: 3px">AIマネージャー</span><span style="font-size: 13px; line-height: 1.6">週次レポートの作成をAI社員へ指示</span></div><div style="display: flex; gap: 14px; padding: 13px 0; border-bottom: 1px solid rgba(242,239,233,.14)"><span class="mo" style="flex: 0 0 104px; font-size: 10px; letter-spacing: .04em; color: #E5432A; padding-top: 3px">AI社員</span><span style="font-size: 13px; line-height: 1.6">営業案件の進捗を集計</span></div><div style="display: flex; gap: 14px; padding: 13px 0; border-bottom: 1px solid rgba(242,239,233,.14)"><span class="mo" style="flex: 0 0 104px; font-size: 10px; letter-spacing: .04em; color: #E5432A; padding-top: 3px">AI社員</span><span style="font-size: 13px; line-height: 1.6">提案書の下書きを作成</span></div><div style="display: flex; gap: 14px; padding: 13px 0; border-bottom: 1px solid rgba(242,239,233,.14)"><span class="mo" style="flex: 0 0 104px; font-size: 10px; letter-spacing: .04em; color: #E5432A; padding-top: 3px">AIマネージャー</span><span style="font-size: 13px; line-height: 1.6">成果物をレビューし、差し戻し</span></div><div style="display: flex; gap: 14px; padding: 13px 0; border-bottom: 1px solid rgba(242,239,233,.14)"><span class="mo" style="flex: 0 0 104px; font-size: 10px; letter-spacing: .04em; color: #E5432A; padding-top: 3px">AI社員</span><span style="font-size: 13px; line-height: 1.6">修正版を提出</span></div><div style="display: flex; gap: 14px; padding: 13px 0; border-bottom: 1px solid rgba(242,239,233,.14)"><span class="mo" style="flex: 0 0 104px; font-size: 10px; letter-spacing: .04em; color: #E5432A; padding-top: 3px">HUMAN</span><span style="font-size: 13px; line-height: 1.6">内容を確認し、最終承認</span></div></div></div></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 32px 48px">
+<div class="rv" style="flex: 1 1 280px; min-width: 0; border-top: 1px solid rgba(242,239,233,.3); padding-top: 26px; display: flex; flex-direction: column; gap: 12px; transition-delay: 0s"><div class="mo lb">01 ／ 組織として動く</div><h3 class="mi" style="margin: 0; font-size: clamp(22px, 2.2vw, 30px); line-height: 1.5">指示・実行・レビューを階層で分担します</h3><p style="margin: 0; font-size: 15px; line-height: 2.05; color: #D6D2CA">部門長・マネージャー・社員の役割をAIが担い、人の組織と同じように仕事を受け渡します。</p></div><div class="rv" style="flex: 1 1 280px; min-width: 0; border-top: 1px solid rgba(242,239,233,.3); padding-top: 26px; display: flex; flex-direction: column; gap: 12px; transition-delay: 0.12s"><div class="mo lb">02 ／ 止まらない</div><h3 class="mi" style="margin: 0; font-size: clamp(22px, 2.2vw, 30px); line-height: 1.5">夜間や休日も業務を進められます</h3><p style="margin: 0; font-size: 15px; line-height: 2.05; color: #D6D2CA">担当者が不在の時間帯も業務を処理できるため、翌営業日には成果物を確認できます。</p></div><div class="rv" style="flex: 1 1 280px; min-width: 0; border-top: 1px solid rgba(242,239,233,.3); padding-top: 26px; display: flex; flex-direction: column; gap: 12px; transition-delay: 0.24s"><div class="mo lb">03 ／ 人が統治する</div><h3 class="mi" style="margin: 0; font-size: clamp(22px, 2.2vw, 30px); line-height: 1.5">監視と最終判断は人が行います</h3><p style="margin: 0; font-size: 15px; line-height: 2.05; color: #D6D2CA">稼働状況の監視、停止の判断、成果物の最終承認は、人が行います。</p></div>
+</div>
+</div>
+<div style="margin-top: clamp(60px, 8vw, 120px); border-bottom: 1px solid #07070A">
+<div style="display: flex; flex-wrap: wrap; flex-direction: row; align-items: stretch; border-top: 1px solid #07070A">
+<div class="rv ph" data-ph style="flex: 1 1 420px; min-width: 0; overflow: hidden"><div class="pi" style="height: 100%"><img src="assets/img/case03.jpg" alt="ノートPCのレポート画面の横で、資料にペンでチェックを入れる手元" style="display: block; width: 100%; height: 100%; min-height: clamp(240px, 30vw, 440px); object-fit: cover"></div></div>
+<div class="rv" style="flex: 1.1 1 420px; min-width: 0; box-sizing: border-box; padding: clamp(28px, 4vw, 64px); display: flex; flex-direction: column; justify-content: center; gap: 18px">
+<div class="mo" style="display: flex; align-items: baseline; gap: 16px; font-size: 12px"><span class="mi" style="font-size: clamp(44px, 5vw, 76px); line-height: 1; letter-spacing: 0; color: transparent; -webkit-text-stroke: 1px #07070A">03</span><span style="color: #B32A08">広告代理店</span></div>
+<h3 class="mi" style="margin: 0; font-size: clamp(26px, 3.2vw, 46px); line-height: 1.4">レポート業務と<br>修正チェックを完全自動化</h3>
+<p style="margin: 0; font-size: 15px; line-height: 2.05; color: #33312D; max-width: 520px">数値の集計からレポート作成、提出前の修正チェックまでを自動化しました。担当者は内容の判断に集中できます。</p>
+<p style="margin: 6px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: 13px; font-weight: 700; letter-spacing: .06em">数値集計<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span>レポート作成<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span>修正チェック<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span><span style="color: #B32A08">自動で完了</span></p>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; flex-direction: row-reverse; align-items: stretch; border-top: 1px solid #07070A">
+<div class="rv ph" data-ph style="flex: 1 1 420px; min-width: 0; overflow: hidden"><div class="pi" style="height: 100%"><img src="assets/img/case04.jpg" alt="窓際でスマホで通話しながらメモを取る営業担当" style="display: block; width: 100%; height: 100%; min-height: clamp(240px, 30vw, 440px); object-fit: cover"></div></div>
+<div class="rv" style="flex: 1.1 1 420px; min-width: 0; box-sizing: border-box; padding: clamp(28px, 4vw, 64px); display: flex; flex-direction: column; justify-content: center; gap: 18px">
+<div class="mo" style="display: flex; align-items: baseline; gap: 16px; font-size: 12px"><span class="mi" style="font-size: clamp(44px, 5vw, 76px); line-height: 1; letter-spacing: 0; color: transparent; -webkit-text-stroke: 1px #07070A">04</span><span style="color: #B32A08">システム開発会社</span></div>
+<h3 class="mi" style="margin: 0; font-size: clamp(26px, 3.2vw, 46px); line-height: 1.4">営業業務を完全自動化</h3>
+<p style="margin: 0; font-size: 15px; line-height: 2.05; color: #33312D; max-width: 520px">リスト作成からアプローチ、追客までを自動化しました。担当者に依存していた営業活動を、継続して動く仕組みに置き換えています。</p>
+<p style="margin: 6px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: 13px; font-weight: 700; letter-spacing: .06em">リスト作成<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span>アプローチ<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span>追客<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span><span style="color: #B32A08">自動で完了</span></p>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; flex-direction: row; align-items: stretch; border-top: 1px solid #07070A">
+<div class="rv ph" data-ph style="flex: 1 1 420px; min-width: 0; overflow: hidden"><div class="pi" style="height: 100%"><img src="assets/img/case05.jpg" alt="テーブルの上の商品をスマホで撮影する手元" style="display: block; width: 100%; height: 100%; min-height: clamp(240px, 30vw, 440px); object-fit: cover"></div></div>
+<div class="rv" style="flex: 1.1 1 420px; min-width: 0; box-sizing: border-box; padding: clamp(28px, 4vw, 64px); display: flex; flex-direction: column; justify-content: center; gap: 18px">
+<div class="mo" style="display: flex; align-items: baseline; gap: 16px; font-size: 12px"><span class="mi" style="font-size: clamp(44px, 5vw, 76px); line-height: 1; letter-spacing: 0; color: transparent; -webkit-text-stroke: 1px #07070A">05</span><span style="color: #B32A08">SNS運用</span></div>
+<h3 class="mi" style="margin: 0; font-size: clamp(26px, 3.2vw, 46px); line-height: 1.4">SNS運用を完全自動化</h3>
+<p style="margin: 0; font-size: 15px; line-height: 2.05; color: #33312D; max-width: 520px">企画、投稿作成、予約、レポートまでを一つの仕組みにまとめました。少人数で複数のアカウントを運用できます。</p>
+<p style="margin: 6px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: 13px; font-weight: 700; letter-spacing: .06em">企画<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span>投稿作成<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span>予約<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span>レポート<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span><span style="color: #B32A08">自動で完了</span></p>
+</div>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 0 64px; margin-top: clamp(40px, 5vw, 72px); border-bottom: 1px solid #07070A">
+<div class="rv cs" style="flex: 1 1 520px; min-width: 0; box-sizing: border-box; border-top: 1px solid #07070A; padding: 34px 0; display: flex; gap: clamp(18px, 2.4vw, 36px); transition-delay: 0s">
+<div class="mi csn" aria-hidden="true" style="flex: 0 0 auto; font-size: clamp(44px, 5vw, 72px); line-height: 1; color: transparent; -webkit-text-stroke: 1px #07070A">06</div>
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="mo lb lbk">CASE 06 ／ 大手総合広告代理店</div>
+<h3 class="mi" style="margin: 0; font-size: clamp(22px, 2.2vw, 30px); line-height: 1.5">AI活用の常駐・並走支援</h3>
+<p style="margin: 0; font-size: 14px; line-height: 2; color: #33312D">業務の棚卸しから着手し、アンケートによる業務の見える化、ツール制作、定着までを支援しています。</p>
+<p style="margin: 6px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: 13px; font-weight: 700; letter-spacing: .06em">棚卸し<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span>見える化<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span>ツール制作<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span><span style="color: #B32A08">社内に定着</span></p>
+</div>
+</div>
+<div class="rv cs" style="flex: 1 1 520px; min-width: 0; box-sizing: border-box; border-top: 1px solid #07070A; padding: 34px 0; display: flex; gap: clamp(18px, 2.4vw, 36px); transition-delay: 0.12s">
+<div class="mi csn" aria-hidden="true" style="flex: 0 0 auto; font-size: clamp(44px, 5vw, 72px); line-height: 1; color: transparent; -webkit-text-stroke: 1px #07070A">07</div>
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="mo lb lbk">CASE 07 ／ 進行管理</div>
+<h3 class="mi" style="margin: 0; font-size: clamp(22px, 2.2vw, 30px); line-height: 1.5">リマインドとアラートを自動配信</h3>
+<p style="margin: 0; font-size: 14px; line-height: 2; color: #33312D">社内チャットに進行状況を自動で通知します。フィードバックの集約とタスクの抽出も自動化しました。</p>
+<p style="margin: 6px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: 13px; font-weight: 700; letter-spacing: .06em">進行通知<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span>FB集約<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span>タスク抽出<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span><span style="color: #B32A08">自動で完了</span></p>
+</div>
+</div>
+<div class="rv cs" style="flex: 1 1 520px; min-width: 0; box-sizing: border-box; border-top: 1px solid #07070A; padding: 34px 0; display: flex; gap: clamp(18px, 2.4vw, 36px); transition-delay: 0s">
+<div class="mi csn" aria-hidden="true" style="flex: 0 0 auto; font-size: clamp(44px, 5vw, 72px); line-height: 1; color: transparent; -webkit-text-stroke: 1px #07070A">08</div>
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="mo lb lbk">CASE 08 ／ 問い合わせ対応</div>
+<h3 class="mi" style="margin: 0; font-size: clamp(22px, 2.2vw, 30px); line-height: 1.5">受付から社内通知まで自動化</h3>
+<p style="margin: 0; font-size: 14px; line-height: 2; color: #33312D">Webサイトからの問い合わせを担当者へすぐに通知し、一次対応まで自動で行います。対応漏れを防げます。</p>
+<p style="margin: 6px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: 13px; font-weight: 700; letter-spacing: .06em">受付<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span>担当者へ通知<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span>一次対応<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span><span style="color: #B32A08">自動で完了</span></p>
+</div>
+</div>
+<div class="rv cs" style="flex: 1 1 520px; min-width: 0; box-sizing: border-box; border-top: 1px solid #07070A; padding: 34px 0; display: flex; gap: clamp(18px, 2.4vw, 36px); transition-delay: 0.12s">
+<div class="mi csn" aria-hidden="true" style="flex: 0 0 auto; font-size: clamp(44px, 5vw, 72px); line-height: 1; color: transparent; -webkit-text-stroke: 1px #07070A">09</div>
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="mo lb lbk">CASE 09 ／ 会議</div>
+<h3 class="mi" style="margin: 0; font-size: clamp(22px, 2.2vw, 30px); line-height: 1.5">議事録とタスク抽出を自動化</h3>
+<p style="margin: 0; font-size: 14px; line-height: 2; color: #33312D">会議の内容から議事録を作成し、担当者ごとのタスクまで整理します。会議後の事務作業を削減できます。</p>
+<p style="margin: 6px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: 13px; font-weight: 700; letter-spacing: .06em">会議<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span>議事録作成<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span>タスク整理<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span><span style="color: #B32A08">自動で完了</span></p>
+</div>
+</div>
+<div class="rv cs" style="flex: 1 1 520px; min-width: 0; box-sizing: border-box; border-top: 1px solid #07070A; padding: 34px 0; display: flex; gap: clamp(18px, 2.4vw, 36px); transition-delay: 0s">
+<div class="mi csn" aria-hidden="true" style="flex: 0 0 auto; font-size: clamp(44px, 5vw, 72px); line-height: 1; color: transparent; -webkit-text-stroke: 1px #07070A">10</div>
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="mo lb lbk">CASE 10 ／ 企画・営業資料</div>
+<h3 class="mi" style="margin: 0; font-size: clamp(22px, 2.2vw, 30px); line-height: 1.5">企画書・提案書の下書きを自動生成</h3>
+<p style="margin: 0; font-size: 14px; line-height: 2; color: #33312D">過去の資料と要件をもとに、構成と下書きを生成します。資料作成にかかる時間を短縮できます。</p>
+<p style="margin: 6px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: 13px; font-weight: 700; letter-spacing: .06em">過去資料<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span>構成<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span>下書き<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span><span style="color: #B32A08">自動で完了</span></p>
+</div>
+</div>
+<div class="rv cs" style="flex: 1 1 520px; min-width: 0; box-sizing: border-box; border-top: 1px solid #07070A; padding: 34px 0; display: flex; gap: clamp(18px, 2.4vw, 36px); transition-delay: 0.12s">
+<div class="mi csn" aria-hidden="true" style="flex: 0 0 auto; font-size: clamp(44px, 5vw, 72px); line-height: 1; color: transparent; -webkit-text-stroke: 1px #07070A">11</div>
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div class="mo lb lbk">CASE 11 ／ 経理</div>
+<h3 class="mi" style="margin: 0; font-size: clamp(22px, 2.2vw, 30px); line-height: 1.5">請求書・見積書の作成と送付を自動化</h3>
+<p style="margin: 0; font-size: 14px; line-height: 2; color: #33312D">案件情報から帳票を作成し、送付まで自動で行います。月末に集中していた作業を分散できます。</p>
+<p style="margin: 6px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-size: 13px; font-weight: 700; letter-spacing: .06em">案件情報<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span>帳票作成<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span>送付<span aria-hidden="true" style="font-weight: 400; opacity: .4">→</span><span style="color: #B32A08">自動で完了</span></p>
+</div>
+</div>
+</div>
+<p class="mo" style="margin: 30px 0 0; font-size: 11px; letter-spacing: .06em; color: #4A4844">※ 守秘義務のため取引先名は業種のみ記載。詳細は面談時にご紹介します。</p>
+</section>
+
+<section id="strength" data-pin>
+<div class="pin-in" style="box-sizing: border-box; padding: clamp(100px, 12vw, 180px) var(--gx)">
+<div class="rv" style="display: flex; flex-direction: column; gap: 22px">
+<div class="mo lb">WHY GLYCE — 03/04</div>
+<h2 class="mi" style="margin: 0; font-size: clamp(28px, 3.8vw, 56px); line-height: 1.45"><span class="ln"><span class="in">自社でも開発と運用を</span></span><span class="ln"><span class="in">続けている会社です。</span></span></h2>
+</div>
+<div class="track" data-track style="display: flex; flex-wrap: wrap; gap: 0 64px; margin-top: clamp(40px, 5vw, 80px)">
+<div class="rv panel" style="flex: 1 1 460px; min-width: 0; display: flex; gap: 28px; padding: 40px 0; border-top: 1px solid rgba(242,239,233,.3)"><div class="mi kj" aria-hidden="true" style="font-size: clamp(64px, 7vw, 110px); line-height: 1; color: var(--ac)">一</div><div style="display: flex; flex-direction: column; gap: 12px"><h3 class="mi pt" style="margin: 0; font-size: 24px; line-height: 1.5">経営の指標でAI導入を説明します</h3><p style="margin: 0; font-size: 15px; line-height: 2.05; color: #D6D2CA">工数、原価、利益率、回収期間など、経営会議でそのまま使える指標でAI導入の効果をご説明します。複数の事業を経営してきた経験をもとにご提案します。</p></div></div>
+<div class="rv panel" style="flex: 1 1 460px; min-width: 0; display: flex; gap: 28px; padding: 40px 0; border-top: 1px solid rgba(242,239,233,.3); transition-delay: .12s"><div class="mi kj" aria-hidden="true" style="font-size: clamp(64px, 7vw, 110px); line-height: 1; color: var(--ac)">二</div><div style="display: flex; flex-direction: column; gap: 12px"><h3 class="mi pt" style="margin: 0; font-size: 24px; line-height: 1.5">ヒアリングした担当者が開発まで行います</h3><p style="margin: 0; font-size: 15px; line-height: 2.05; color: #D6D2CA">コンサルタントとエンジニアを分けていません。課題を伺った担当者が設計から開発、運用まで担当するため、認識のずれが起きにくい体制です。</p></div></div>
+<div class="rv panel" style="flex: 1 1 460px; min-width: 0; display: flex; gap: 28px; padding: 40px 0; border-top: 1px solid rgba(242,239,233,.3)"><div class="mi kj" aria-hidden="true" style="font-size: clamp(64px, 7vw, 110px); line-height: 1; color: var(--ac)">三</div><div style="display: flex; flex-direction: column; gap: 12px"><h3 class="mi pt" style="margin: 0; font-size: 24px; line-height: 1.5">特定の製品に偏らない提案をします</h3><p style="margin: 0; font-size: 15px; line-height: 2.05; color: #D6D2CA">特定のツールの販売を目的とした提案は行いません。Claudeを中心に、貴社の環境と目的に合うツールの組み合わせを設計します。</p></div></div>
+<div class="rv panel" style="flex: 1 1 460px; min-width: 0; display: flex; gap: 28px; padding: 40px 0; border-top: 1px solid rgba(242,239,233,.3); transition-delay: .12s"><div class="mi kj" aria-hidden="true" style="font-size: clamp(64px, 7vw, 110px); line-height: 1; color: var(--ac)">四</div><div style="display: flex; flex-direction: column; gap: 12px"><h3 class="mi pt" style="margin: 0; font-size: 24px; line-height: 1.5">納品後も保守と改善を続けます</h3><p style="margin: 0; font-size: 15px; line-height: 2.05; color: #D6D2CA">業務内容の変化に合わせて、納品後も月次で保守と改善を行います。</p></div></div>
+<div class="rv panel" style="flex: 1 1 460px; min-width: 0; display: flex; gap: 28px; padding: 40px 0; border-top: 1px solid rgba(242,239,233,.3)"><div class="mi kj" aria-hidden="true" style="font-size: clamp(64px, 7vw, 110px); line-height: 1; color: var(--ac)">五</div><div style="display: flex; flex-direction: column; gap: 12px"><h3 class="mi pt" style="margin: 0; font-size: 24px; line-height: 1.5">ツールの販売プラットフォームを運営しています</h3><p style="margin: 0; font-size: 15px; line-height: 2.05; color: #D6D2CA">自動化プロダクトを6つ自社で運営し、ツールを売買できるマーケットプレイス「アルヤン」も運営しています。実用性のあるツールでなければ販売にはつながらないため、その販売実績を開発力の指標としています。</p><div class="mo" style="font-size: 11px; color: var(--ac)"><span style="white-space: nowrap">販売実績 7,000件</span> ／ <span style="white-space: nowrap">出品ツール 5,000本</span></div></div></div>
+<div class="rv panel" style="flex: 1 1 460px; min-width: 0; display: flex; gap: 28px; padding: 40px 0; border-top: 1px solid rgba(242,239,233,.3); transition-delay: .12s"><div class="mi kj" aria-hidden="true" style="font-size: clamp(64px, 7vw, 110px); line-height: 1; color: var(--ac)">六</div><div style="display: flex; flex-direction: column; gap: 12px"><h3 class="mi pt" style="margin: 0; font-size: 24px; line-height: 1.5">実績のあるエンジニアを派遣できます</h3><p style="margin: 0; font-size: 15px; line-height: 2.05; color: #D6D2CA">アルヤンでツールを販売している開発者と、実績のあるエンジニアのリストを保有しています。必要に応じて、SESとして貴社へ派遣できます。</p><div class="mo" style="font-size: 11px; color: var(--ac)">登録エンジニア 600名</div></div></div>
+</div>
+<div class="pinbar" aria-hidden="true" style="height: 1px; background: rgba(242,239,233,.25)"><div data-pinbar style="height: 3px; margin-top: -1px; background: var(--ac); transform-origin: left"></div></div>
+</div>
+</section>
+
+<section id="flow" style="position: relative; padding: clamp(60px, 8vw, 120px) var(--gx) clamp(100px, 12vw, 180px)">
+<div style="display: flex; flex-wrap: wrap; gap: 40px 80px">
+<div class="rv flh" style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 22px; position: sticky; top: 120px; align-self: flex-start">
+<div class="mo lb">FLOW — 04/04</div>
+<h2 class="mi" style="margin: 0; font-size: clamp(28px, 3.8vw, 56px); line-height: 1.45"><span class="ln"><span class="in">ご相談から</span></span><span class="ln"><span class="in">運用開始までの流れ</span></span></h2>
+</div>
+<div data-flow style="flex: 1.2 1 480px; min-width: 0; position: relative; padding-left: clamp(36px, 5vw, 72px); display: flex; flex-direction: column; gap: clamp(48px, 6vw, 84px)">
+<div aria-hidden="true" style="position: absolute; left: 8px; top: 8px; bottom: 8px; width: 1px; background: rgba(242,239,233,.25)"></div>
+<div data-line aria-hidden="true" style="position: absolute; left: 7px; top: 8px; bottom: 8px; width: 3px; background: var(--ac); transform-origin: top"></div>
+<div class="rv" style="position: relative; display: flex; flex-direction: column; gap: 12px"><span data-dot aria-hidden="true" style="position: absolute; left: calc(2px - clamp(36px, 5vw, 72px)); top: 4px; width: 13px; height: 13px; border-radius: 50%; background: var(--ac); border: 1px solid var(--ac); box-sizing: border-box; transition: background .4s, transform .4s"></span><div class="mo lb">STEP 01</div><h3 class="mi" style="margin: 0; font-size: clamp(26px, 3vw, 44px)">経営課題のヒアリング</h3><p style="margin: 0; font-size: 15px; line-height: 2.05; color: #D6D2CA; max-width: 520px">事業の状況と経営課題を伺います。AIを導入すべきかどうかも含めて、方向性をお伝えします。</p></div>
+<div class="rv" style="position: relative; display: flex; flex-direction: column; gap: 12px"><span data-dot aria-hidden="true" style="position: absolute; left: calc(2px - clamp(36px, 5vw, 72px)); top: 4px; width: 13px; height: 13px; border-radius: 50%; background: var(--ac); border: 1px solid var(--ac); box-sizing: border-box; transition: background .4s, transform .4s"></span><div class="mo lb">STEP 02</div><h3 class="mi" style="margin: 0; font-size: clamp(26px, 3vw, 44px)">業務の棚卸しと投資設計</h3><p style="margin: 0; font-size: 15px; line-height: 2.05; color: #D6D2CA; max-width: 520px">アンケートとヒアリングで業務を見える化し、費用対効果の大きい順に優先度をつけます。</p></div>
+<div class="rv" style="position: relative; display: flex; flex-direction: column; gap: 12px"><span data-dot aria-hidden="true" style="position: absolute; left: calc(2px - clamp(36px, 5vw, 72px)); top: 4px; width: 13px; height: 13px; border-radius: 50%; background: var(--ac); border: 1px solid var(--ac); box-sizing: border-box; transition: background .4s, transform .4s"></span><div class="mo lb">STEP 03</div><h3 class="mi" style="margin: 0; font-size: clamp(26px, 3vw, 44px)">設計・開発</h3><p style="margin: 0; font-size: 15px; line-height: 2.05; color: #D6D2CA; max-width: 520px">小さな単位で開発し、現場で試していただきながら仕上げます。早い段階で、実際に動くものをご確認いただけます。</p></div>
+<div class="rv" style="position: relative; display: flex; flex-direction: column; gap: 12px"><span data-dot aria-hidden="true" style="position: absolute; left: calc(2px - clamp(36px, 5vw, 72px)); top: 4px; width: 13px; height: 13px; border-radius: 50%; background: var(--ac); border: 1px solid var(--ac); box-sizing: border-box; transition: background .4s, transform .4s"></span><div class="mo lb">STEP 04</div><h3 class="mi" style="margin: 0; font-size: clamp(26px, 3vw, 44px)">定着・保守</h3><p style="margin: 0; font-size: 15px; line-height: 2.05; color: #D6D2CA; max-width: 520px">使い方のレクチャーと運用ルールづくりまで支援し、月次で改善を続けます。</p></div>
+</div>
+</div>
+</section>
+
+<section id="faq" style="padding: 0 var(--gx) clamp(100px, 12vw, 180px)">
+<div style="max-width: 980px; margin: 0 auto">
+<div class="mo lb rv" style="margin-bottom: 28px">FAQ</div>
+<div class="rv" style="border-top: 1px solid rgba(242,239,233,.3)">
+
+<details style="border-bottom: 1px solid rgba(242,239,233,.3)">
+<summary class="mi" style="display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 30px 4px; font-size: clamp(18px, 2vw, 26px); line-height: 1.6"><span>経営コンサルティング会社と、何が違いますか？</span><span class="pm" aria-hidden="true" style="font-family: 'JetBrains Mono', monospace; font-weight: 400; font-size: 30px; color: var(--ac); line-height: 1">+</span></summary>
+<p style="margin: 0; padding: 0 4px 32px; font-size: 15px; line-height: 2.1; color: #D6D2CA; max-width: 760px">戦略の立案だけでなく、実際に動く仕組みの開発まで行います。経営の視点での設計と、エンジニアリングによる実装の両方を、同じチームが担当します。</p>
+</details>
+
+<details style="border-bottom: 1px solid rgba(242,239,233,.3)">
+<summary class="mi" style="display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 30px 4px; font-size: clamp(18px, 2vw, 26px); line-height: 1.6"><span>AIに詳しい社員がいなくても依頼できますか？</span><span class="pm" aria-hidden="true" style="font-family: 'JetBrains Mono', monospace; font-weight: 400; font-size: 30px; color: var(--ac); line-height: 1">+</span></summary>
+<p style="margin: 0; padding: 0 4px 32px; font-size: 15px; line-height: 2.1; color: #D6D2CA; max-width: 760px">はい。業務内容さえ伺えれば、何をどう自動化できるかはこちらで設計します。導入後に社内で使いこなせるよう、レクチャーとコーチングも行います。</p>
+</details>
+
+<details style="border-bottom: 1px solid rgba(242,239,233,.3)">
+<summary class="mi" style="display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 30px 4px; font-size: clamp(18px, 2vw, 26px); line-height: 1.6"><span>どのAIツールに対応していますか？</span><span class="pm" aria-hidden="true" style="font-family: 'JetBrains Mono', monospace; font-weight: 400; font-size: 30px; color: var(--ac); line-height: 1">+</span></summary>
+<p style="margin: 0; padding: 0 4px 32px; font-size: 15px; line-height: 2.1; color: #D6D2CA; max-width: 760px">Claudeを中心に、主要な生成AIと業務ツール全般に対応します。すでに契約しているツールがある場合は、その環境を活かした設計を優先します。</p>
+</details>
+
+<details style="border-bottom: 1px solid rgba(242,239,233,.3)">
+<summary class="mi" style="display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 30px 4px; font-size: clamp(18px, 2vw, 26px); line-height: 1.6"><span>小さな業務ひとつからでも相談できますか？</span><span class="pm" aria-hidden="true" style="font-family: 'JetBrains Mono', monospace; font-weight: 400; font-size: 30px; color: var(--ac); line-height: 1">+</span></summary>
+<p style="margin: 0; padding: 0 4px 32px; font-size: 15px; line-height: 2.1; color: #D6D2CA; max-width: 760px">可能です。まずはひとつの業務で効果を確かめ、そこから範囲を広げていく進め方をおすすめしています。</p>
+</details>
+
+<details style="border-bottom: 1px solid rgba(242,239,233,.3)">
+<summary class="mi" style="display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 30px 4px; font-size: clamp(18px, 2vw, 26px); line-height: 1.6"><span>開発したツールの保守はお願いできますか？</span><span class="pm" aria-hidden="true" style="font-family: 'JetBrains Mono', monospace; font-weight: 400; font-size: 30px; color: var(--ac); line-height: 1">+</span></summary>
+<p style="margin: 0; padding: 0 4px 32px; font-size: 15px; line-height: 2.1; color: #D6D2CA; max-width: 760px">はい。納品後も月次で保守・改善を担当します。業務の変化に合わせた機能追加にも対応します。</p>
+</details>
+
+<details style="border-bottom: 1px solid rgba(242,239,233,.3)">
+<summary class="mi" style="display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 30px 4px; font-size: clamp(18px, 2vw, 26px); line-height: 1.6"><span>費用はどのくらいかかりますか？</span><span class="pm" aria-hidden="true" style="font-family: 'JetBrains Mono', monospace; font-weight: 400; font-size: 30px; color: var(--ac); line-height: 1">+</span></summary>
+<p style="margin: 0; padding: 0 4px 32px; font-size: 15px; line-height: 2.1; color: #D6D2CA; max-width: 760px">業務の内容と範囲によって変わるため、無料相談で状況を伺ったうえで個別にお見積りします。</p>
+</details>
+
+</div>
+</div>
+</section>
+
+<section id="contact" style="position: relative; isolation: isolate; overflow: hidden; border-top: 1px solid rgba(242,239,233,.3); padding: clamp(100px, 13vw, 200px) var(--gx); display: flex; flex-direction: column; align-items: center; gap: clamp(40px, 5vw, 72px); text-align: center">
+<img src="assets/img/contact.jpg" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .5; z-index: -1; pointer-events: none">
+<div class="mo lb rv">CONTACT</div>
+<div data-zoom style="will-change: transform"><h2 class="mi rv" style="margin: 0; font-size: clamp(32px, 6.4vw, 100px); line-height: 1.3"><span class="ln"><span class="in">まずはお気軽に</span></span><span class="ln"><span class="in">ご相談ください。</span></span></h2></div>
+<div class="rv" style="position: relative; width: 320px; height: 320px; display: flex; align-items: center; justify-content: center">
+<svg aria-hidden="true" viewBox="0 0 320 320" style="position: absolute; inset: 0; width: 100%; height: 100%; animation: spin 22s linear infinite"><defs><path id="ring" d="M160,160 m-146,0 a146,146 0 1,1 292,0 a146,146 0 1,1 -292,0"/></defs><text fill="#F2EFE9" font-family="JetBrains Mono, monospace" font-size="13" letter-spacing="3"><textPath href="#ring" textLength="905">FREE CONSULTATION — LET US TALK — FREE CONSULTATION — LET US TALK —</textPath></text></svg>
+<a class="mag mi" data-mag href="https://glyce.jp/contact" style="width: 220px; height: 220px; border-radius: 50%; background: var(--ac); color: #07070A; text-decoration: none; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; font-size: 24px">無料で<br>相談する<span aria-hidden="true" style="font-size: 22px">↗</span></a>
+</div>
+<p class="rv" style="margin: 0; font-size: 15px; line-height: 2.1; color: #D6D2CA">AIに関するご相談でなくても構いません。経営や事業の課題からお聞かせください。<br><a class="ul" href="https://lin.ee/DzfL5dA1" style="color: #F2EFE9; text-decoration: none; padding: 12px 0; display: inline-block">公式LINEで問い合わせる ↗</a></p>
+</section>
+
+<footer style="border-top: 1px solid rgba(242,239,233,.3); padding: 56px var(--gx) 40px; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 28px 56px; color: #A9A6A0">
+<div><div class="mo" style="font-weight: 700; font-size: 24px; letter-spacing: .3em; color: #F2EFE9">GLYCE</div><p style="margin: 12px 0 0; font-size: 12px; letter-spacing: .14em">経営とAIのコンサルティング</p></div>
+<nav class="mo" style="display: flex; flex-wrap: wrap; gap: 0 28px; font-size: 11px"><a class="ul" href="#position" style="color: #F2EFE9; text-decoration: none; padding: 14px 0">POSITION</a><a class="ul" href="#services" style="color: #F2EFE9; text-decoration: none; padding: 14px 0">SERVICE</a><a class="ul" href="#works" style="color: #F2EFE9; text-decoration: none; padding: 14px 0">WORKS</a><a class="ul" href="#strength" style="color: #F2EFE9; text-decoration: none; padding: 14px 0">WHY</a><a class="ul" href="#flow" style="color: #F2EFE9; text-decoration: none; padding: 14px 0">FLOW</a><a class="ul" href="#contact" style="color: #F2EFE9; text-decoration: none; padding: 14px 0">CONTACT</a></nav>
+<div class="mo" style="font-size: 11px">© 2026 GLYCE</div>
+</footer>
+
+</div>
+<script>
+(function () {
+  'use strict';
+  class Lp {
+  constructor() { this.props = { accent: '#E5432A' }; this.state = { label: 'GLYCE', sec: 0, pct: 0 }; }
+  componentDidMount() { this.tries = 0; this.offs = []; this.boot(); }
+  componentWillUnmount() {
+    this.dead = true; cancelAnimationFrame(this.raf); clearTimeout(this.t); clearInterval(this.iv);
+    if (this.io) this.io.disconnect();
+    (this.offs || []).forEach(function (f) { f(); });
+  }
+  on(target, ev, fn, opt) { target.addEventListener(ev, fn, opt); this.offs.push(function () { target.removeEventListener(ev, fn, opt); }); }
+  boot() {
+    var self = this;
+    var q = function (s) { return document.querySelector(s); };
+    var qa = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+    var cv = q('[data-cv]');
+    if ((!cv || !qa('[data-w]').length) && this.tries++ < 30) { this.t = setTimeout(function () { self.boot(); }, 150); return; }
+    if (!cv) return;
+    var mm = window.matchMedia('(prefers-reduced-motion: reduce)');
+    this.reduce = mm.matches;
+    if (mm.addEventListener) this.on(mm, 'change', function () { self.reduce = mm.matches; if (!self.reduce) { cancelAnimationFrame(self.raf); self.raf = requestAnimationFrame(function (t) { self.frame(t); }); } });
+
+    this.cv = cv; this.ctx = cv.getContext('2d'); this.hero = q('[data-hero]');
+    this.bar = q('[data-bar]'); this.cur = q('[data-cur]'); this.man = q('[data-man]');
+    this.wordsEl = qa('[data-w]'); this.pin = q('[data-pin]'); this.track = q('[data-track]'); this.pinbar = q('[data-pinbar]'); this.burst = q('[data-burst]'); this.pars = qa('[data-par]'); this.dots = qa('[data-dot]'); this.zoom = q('[data-zoom]'); this.curtain = q('[data-curtain]'); this.ind = q('[data-ind]'); this.root = q('[data-root]'); this.vel = 0; this.skLast = 0; this.tf = q('[data-tf]'); this.stage = q('[data-stage]'); this.chips = qa('[data-chip]'); this.tls = qa('[data-tl]'); this.core = q('[data-core]'); this.tfa = q('[data-tfa]'); this.tfb = q('[data-tfb]'); this.tfbar = q('[data-tfbar]'); this.mode = 'word'; this.al = 1; this.oy = 0; this.fixedCv = false; this.tfp = 1; this.secI = 0; this.tfLast = -1; this.rnd = [[0.42, 0.55, -16], [-0.05, 0.9, 11], [0.3, -0.12, 7], [0.2, 0.75, -9], [0.62, 0.3, 13], [0.1, -0.2, -6], [-0.2, 0.45, 18], [0.34, 0.1, -12], [0.55, -0.3, 8], [0.05, -0.25, -15], [0.28, -0.35, 10], [-0.3, -0.3, -7]]; this.phs = qa('[data-ph]'); this.secs = ['#top', '[data-man]', '#position', '#transform', '#services', '#works', '#strength', '#flow', '#faq', '#contact'].map(q); this.scr = []; this.flow = q('[data-flow]'); this.line = q('[data-line]'); this.skewEl = q('[data-skew]');
+    this.list = ['GLYCE', 'AI', '自動化', '実装']; this.wi = 0; this.P = [];
+    this.mouse = { x: -9999, y: -9999 }; this.px = -100; this.py = -100; this.cx = -100; this.cy = -100; this.cs = 1; this.ct = 1;
+    this.sk = 0; this.lastY = window.scrollY || 0; this.lit = -1; this.lastSwap = 0;
+
+    if ('IntersectionObserver' in window && !this.reduce) {
+      this.io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          e.target.classList.remove('h'); self.io.unobserve(e.target);
+          self.scr.forEach(function (el) { if (!el.__done && (el === e.target || e.target.contains(el))) { el.__done = true; self.scramble(el); } });
+        });
+      }, { threshold: 0.15 });
+      qa('.rv').forEach(function (el) { el.classList.add('h'); self.io.observe(el); });
+    }
+
+    var names = { '#position': 'POSITION', '#top': 'GLYCE', '#services': 'SERVICE', '#works': 'WORKS', '#strength': 'WHY', '#flow': 'FLOW', '#contact': 'CONTACT' };
+    qa('a[href^="#"]').forEach(function (a) {
+      self.on(a, 'click', function (e) {
+        var id = a.getAttribute('href'), target = q(id), cu = self.curtain;
+        if (!target || !self.scrollable || self.reduce || !cu.animate) return;
+        e.preventDefault(); e.stopPropagation();
+        if (self.busy) return; self.busy = true;
+        self.setState({ label: names[id] || 'GLYCE' });
+        var ease = 'cubic-bezier(.76,0,.24,1)';
+        var a1 = cu.animate([{ transform: 'translateY(101%)' }, { transform: 'translateY(0)' }], { duration: 650, easing: ease, fill: 'forwards' });
+        a1.onfinish = function () {
+          var root = document.documentElement; root.style.scrollBehavior = 'auto';
+          window.scrollTo(0, target.getBoundingClientRect().top + (window.scrollY || 0)); root.style.scrollBehavior = '';
+          setTimeout(function () {
+            var a2 = cu.animate([{ transform: 'translateY(0)' }, { transform: 'translateY(-101%)' }], { duration: 760, easing: ease, fill: 'forwards' });
+            a2.onfinish = function () { a1.cancel(); a2.cancel(); self.busy = false; };
+          }, 280);
+        };
+      });
+    });
+    this.resize();
+    this.on(window, 'resize', function () { self.resize(); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (!self.dead) self.setWord(false); });
+    if (document.fonts && document.fonts.load) document.fonts.load('800 100px "Shippori Mincho B1"', 'GLYCEAI自動化実装').then(function () { if (!self.dead && self.mode === 'word') self.setWord(false); });
+    this.on(window, 'pointermove', function (e) { var r = cv.getBoundingClientRect(); self.mouse.x = e.clientX - r.left; self.mouse.y = e.clientY - r.top; });
+
+    if (window.matchMedia('(pointer: fine)').matches && !this.reduce) {
+      this.on(window, 'pointermove', function (e) {
+        self.px = e.clientX; self.py = e.clientY; self.cur.style.opacity = 1;
+        var t = e.target && e.target.closest ? e.target.closest('a,summary,[data-tilt],.sv') : null;
+        self.ct = t ? 3.2 : 1;
+      });
+      qa('[data-mag]').forEach(function (el) {
+        self.on(el, 'pointermove', function (e) { var r = el.getBoundingClientRect(); el.style.transform = 'translate(' + (e.clientX - r.left - r.width / 2) * 0.3 + 'px,' + (e.clientY - r.top - r.height / 2) * 0.3 + 'px)'; });
+        self.on(el, 'pointerleave', function () { el.style.transform = ''; });
+      });
+      qa('[data-tilt]').forEach(function (el) {
+        self.on(el, 'pointermove', function (e) {
+          var r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+          el.style.transition = 'transform .15s ease-out'; el.style.transform = 'perspective(900px) rotateX(' + (0.5 - y) * 9 + 'deg) rotateY(' + (x - 0.5) * 9 + 'deg)';
+          el.style.setProperty('--mx', x * 100 + '%'); el.style.setProperty('--my', y * 100 + '%'); el.style.setProperty('--o', '.26');
+        });
+        self.on(el, 'pointerleave', function () { el.style.transform = ''; el.style.setProperty('--o', '0'); });
+      });
+    }
+    this.raf = requestAnimationFrame(function (t) { self.frame(t); });
+  }
+  scramble(el) {
+    var node = el.firstChild, orig = node.nodeValue, n = 0, total = 16, pool = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789/';
+    var iv = setInterval(function () {
+      n++; var keep = Math.floor(orig.length * n / total), out = '';
+      for (var i = 0; i < orig.length; i++) { var c = orig.charAt(i); out += (i < keep || c === ' ' || c === '／' || c === '—') ? c : pool.charAt(Math.floor(Math.random() * pool.length)); }
+      node.nodeValue = n >= total ? orig : out;
+      if (n >= total) clearInterval(iv);
+    }, 45);
+  }
+  resize() {
+    var W = this.fixedCv ? window.innerWidth : this.hero.clientWidth, H = this.fixedCv ? window.innerHeight : this.hero.clientHeight;
+    if (!W || !H) return;
+    var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    this.W = W; this.H = H; this.cv.width = W * dpr; this.cv.height = H * dpr;
+    this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var n = W < 700 ? 1800 : 5200;
+    if (this.P.length !== n) {
+      this.P = [];
+      for (var i = 0; i < n; i++) this.P.push({ x: Math.random() * W, y: Math.random() * H, vx: 0, vy: 0, tx: 0, ty: 0, t: false, a: Math.random() * 6.28, s: Math.random() < 0.1 ? 2.2 : 1.3, hot: Math.random() < 0.14 });
+    }
+    if (this.mode && this.mode !== 'word') this.setMode(this.mode); else this.setWord(false);
+  }
+  setMode(m) {
+    this.mode = m; var P = this.P, W = this.W, H = this.H, n = P.length, i, p;
+    if (m === 'word') { this.lastSwap = 0; this.setWord(false); return; }
+    var cols = Math.ceil(Math.sqrt(n * W / H)), rows = Math.ceil(n / cols), R = Math.min(W, H) * 0.37;
+    for (i = 0; i < n; i++) {
+      p = P[i];
+      if (m === 'chaos') { p.t = false; p.vx += (Math.random() - 0.5) * 34; p.vy += (Math.random() - 0.5) * 34; }
+      else if (m === 'grid') { p.t = true; p.tx = ((i % cols) + 0.5) * W / cols; p.ty = (Math.floor(i / cols) + 0.5) * H / rows; }
+      else if (m === 'flow') { p.t = false; p.ly = ((i % 18) + 0.5) * H / 18 + (p.a - 3.14) * 1.2; p.sp = 1.4 + (p.a % 1) * 3; }
+      else if (m === 'ring') { p.t = false; p.ra = p.a; p.rr = R + ((p.a * 7) % 1 - 0.5) * (i % 5 === 0 ? 140 : 24); p.dir = i % 7 === 0 ? -1 : 1; }
+    }
+  }
+  setWord(burst) {
+    var W = this.W, H = this.H, word = this.list[this.wi % this.list.length];
+    if (!W) return;
+    var sc = 0.5, o = document.createElement('canvas'); o.width = Math.ceil(W * sc); o.height = Math.ceil(H * sc);
+    var c = o.getContext('2d'), fam = '"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif';
+    c.font = '800 100px ' + fam;
+    var cyR = W < 700 ? 0.36 : 0.4, fs = Math.min(100 * (W * 0.8) / c.measureText(word).width, H * (W < 700 ? 0.2 : 0.44));
+    var h1 = this.hero && this.hero.querySelector('h1'), lim = h1 ? h1.getBoundingClientRect().top - this.hero.getBoundingClientRect().top : 0;
+    if (lim > 0) fs = Math.min(fs, Math.max(H * 0.12, (lim - 28 - H * cyR) / 0.46));
+    fs *= sc;
+    c.font = '800 ' + fs + 'px ' + fam; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = '#fff';
+    c.fillText(word, o.width / 2, o.height * cyR);
+    var d = c.getImageData(0, 0, o.width, o.height).data, pts = [], step = W < 700 ? 2 : 2;
+    for (var y = 0; y < o.height; y += step) for (var x = 0; x < o.width; x += step) if (d[(y * o.width + x) * 4 + 3] > 128) pts.push(x / sc, y / sc);
+    var m = pts.length / 2, P = this.P, bound = Math.floor(P.length * 0.93);
+    for (var i = 0; i < P.length; i++) {
+      var p = P[i];
+      if (m && i < bound) { var k = Math.floor(Math.random() * m) * 2; p.tx = pts[k] + (Math.random() - 0.5) * 1.6; p.ty = pts[k + 1] + (Math.random() - 0.5) * 1.6; p.t = true; }
+      else p.t = false;
+      if (burst) { p.vx += (Math.random() - 0.5) * 26; p.vy += (Math.random() - 0.5) * 26; }
+    }
+  }
+  frame(ts) {
+    if (this.dead) return;
+    var self = this, vh = window.innerHeight, sy = window.scrollY || 0, sh = document.documentElement.scrollHeight;
+    var scrollable = sh > vh + 80 && vh <= 1600 && !this.reduce;
+    var clamp = function (v) { return v < 0 ? 0 : v > 1 ? 1 : v; };
+    this.scrollable = scrollable;
+    var pinOn = scrollable && window.innerWidth >= 900;
+    if (pinOn !== this.pinOn) { this.pinOn = pinOn; this.pin.classList.toggle('pin', pinOn); this.pvh = 0; if (!pinOn) { this.track.style.transform = ''; } }
+    if (pinOn) {
+      if (this.pvh !== vh) { this.pvh = vh; this.pin.style.setProperty('--vh', vh + 'px'); this.pin.style.setProperty('--ph', vh * 4.8 + 'px'); }
+      var pr = this.pin.getBoundingClientRect(), pp = clamp(-pr.top / (pr.height - vh));
+      this.track.style.transform = 'translateX(' + (-pp * (this.track.scrollWidth - this.track.clientWidth)) + 'px)';
+      this.pinbar.style.transform = 'scaleX(' + pp + ')';
+    }
+    var br = this.burst.getBoundingClientRect(), bp = clamp((vh - br.top) / (vh * 0.95));
+    this.burst.style.clipPath = scrollable && bp < 1 ? 'circle(' + (bp * bp * Math.sqrt(br.width * br.width + vh * vh) * 1.05) + 'px at 50% 0px)' : '';
+    this.pars.forEach(function (el) { el.style.transform = scrollable ? 'translateY(' + (el.parentElement.getBoundingClientRect().top * -0.2) + 'px)' : ''; });
+    this.dots.forEach(function (el) {
+      var on = !scrollable || el.getBoundingClientRect().top < vh * 0.68;
+      el.style.background = on ? 'var(--ac)' : '#07070A'; el.style.transform = on ? 'scale(1.5)' : '';
+    });
+    this.phs.forEach(function (el) {
+      var r = el.getBoundingClientRect(), im = el.querySelector('img'); if (el.classList.contains('h') && r.top < vh * 0.85 && r.bottom > 0) el.classList.remove('h');
+      if (im && r.bottom > -200 && r.top < vh + 200) im.style.setProperty('--py', (scrollable ? ((r.top + r.height / 2 - vh / 2) * -0.09) : 0) + 'px');
+    });
+    this.ind.style.opacity = scrollable && sy > 240 ? 1 : 0;
+    if (scrollable) {
+      var cur = 0;
+      for (var si = 0; si < this.secs.length; si++) { if (this.secs[si] && this.secs[si].getBoundingClientRect().top < vh * 0.5) cur = si; }
+      this.secI = cur; var pct = Math.round(clamp(sy / (sh - vh)) * 100);
+      if (pct !== this.state.pct && cur === this.state.sec) this.setState({ pct: pct });
+      if (cur !== this.state.sec) { this.setState({ sec: cur, pct: pct }); if (this.ind.animate) this.ind.animate([{ transform: 'translateY(10px)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 450, easing: 'cubic-bezier(.16,1,.3,1)' }); }
+    }
+    var tfOn = scrollable && window.innerWidth >= 900, ez = function (t) { return t * t * (3 - 2 * t); };
+    if (tfOn !== this.tfOn) {
+      this.tfOn = tfOn; this.tf.classList.toggle('tf-on', tfOn); this.tvh = 0; this.tfLast = -1;
+      if (!tfOn) {
+        this.tfp = 1;
+        this.chips.forEach(function (el) { el.style.transform = ''; el.style.borderColor = 'var(--ac)'; el.lastChild.firstChild.nodeValue = '自動'; el.lastChild.style.color = 'var(--ac)'; el.__on = true; });
+        this.tls.forEach(function (el) { el.style.transform = ''; });
+        this.tfa.style.opacity = ''; this.tfb.style.opacity = 0; this.tfbar.style.transform = '';
+      }
+    }
+    if (tfOn) {
+      if (this.tvh !== vh) { this.tvh = vh; this.tf.style.setProperty('--vh', vh + 'px'); this.tf.style.setProperty('--ph', vh * 3.4 + 'px'); }
+      var tr = this.tf.getBoundingClientRect(), tp = clamp(-tr.top / (tr.height - vh)); this.tfp = tp;
+      if (Math.abs(tp - this.tfLast) > 0.0004) {
+        this.tfLast = tp;
+        var sw = this.stage.clientWidth, shh = this.stage.clientHeight, rnd = this.rnd;
+        this.chips.forEach(function (el, i) {
+          var qv = ez(clamp((tp - 0.06 - i * 0.022) / 0.42)), r = rnd[i % rnd.length];
+          el.style.transform = 'translate(' + (r[0] * sw * (1 - qv)) + 'px,' + (r[1] * shh * (1 - qv)) + 'px) rotate(' + (r[2] * (1 - qv)) + 'deg)';
+          var on = qv > 0.97;
+          if (el.__on !== on) { el.__on = on; el.style.borderColor = on ? 'var(--ac)' : 'rgba(242,239,233,.28)'; el.lastChild.firstChild.nodeValue = on ? '自動' : '手作業'; el.lastChild.style.color = on ? 'var(--ac)' : '#A9A6A0'; }
+        });
+        var lq = ez(clamp((tp - 0.56) / 0.2)), cq = ez(clamp((tp - 0.7) / 0.18));
+        this.tls.forEach(function (el) { el.style.transform = el.hasAttribute('data-v') ? 'scaleY(' + lq + ')' : 'scaleX(' + lq + ')'; });
+        this.core.style.transform = 'scale(' + (0.4 + 0.6 * cq) + ')'; this.core.style.opacity = cq;
+        this.tfa.style.opacity = clamp((tp - 0.5) / 0.18); this.tfb.style.opacity = 1 - clamp((tp - 0.4) / 0.18);
+        this.tfbar.style.transform = 'scaleX(' + tp + ')';
+      }
+    }
+    var zr = this.zoom.getBoundingClientRect();
+    this.zoom.style.transform = scrollable ? 'scale(' + (0.5 + 0.5 * clamp((vh - zr.top) / (vh * 0.75))) + ')' : '';
+
+    this.bar.style.transform = 'scaleX(' + (scrollable ? clamp(sy / (sh - vh)) : 0) + ')';
+    var mr = this.man.getBoundingClientRect();
+    var lit = scrollable ? Math.round(clamp((vh * 0.82 - mr.top) / (mr.height * 0.85)) * this.wordsEl.length) : this.wordsEl.length;
+    if (lit !== this.lit) { this.wordsEl.forEach(function (w, i) { var on = i < lit; w.style.opacity = on ? 1 : 0.1; w.style.transform = on ? '' : 'translateY(8px)'; w.style.filter = ''; }); this.lit = lit; }
+    var fr = this.flow.getBoundingClientRect();
+    this.line.style.transform = 'scaleY(' + (scrollable ? clamp((vh * 0.68 - fr.top) / fr.height) : 1) + ')';
+    var v = sy - this.lastY; this.lastY = sy;
+    var vc = v > 70 ? 70 : v < -70 ? -70 : v; this.vel = scrollable ? vc : 0;
+    this.sk += (vc * 0.26 - this.sk) * 0.12;
+    var skv = scrollable && Math.abs(this.sk) > 0.02 ? this.sk : 0;
+    if (skv !== this.skLast) { this.skLast = skv; this.root.style.setProperty('--sk', skv.toFixed(2)); this.skewEl.style.transform = skv ? 'skewX(' + (-skv * 0.6) + 'deg)' : ''; }
+    if (!this.mqa || !this.mqa.length) this.mqa = this.skewEl.getAnimations ? this.skewEl.getAnimations({ subtree: true }) : [];
+    var rate = 1 + Math.abs(skv) * 0.15; this.mqa.forEach(function (a) { a.playbackRate = rate; });
+    this.cx += (this.px - this.cx) * 0.22; this.cy += (this.py - this.cy) * 0.22; this.cs += (this.ct - this.cs) * 0.18;
+    this.cur.style.transform = 'translate(' + this.cx + 'px,' + this.cy + 'px) scale(' + this.cs + ')';
+
+    var fix = false;
+    if (fix !== this.fixedCv) {
+      this.fixedCv = fix; var cs = this.cv.style;
+      if (fix) { cs.position = 'fixed'; cs.zIndex = '-1'; } else { cs.position = 'absolute'; cs.zIndex = ''; }
+      this.resize();
+    }
+    var modes = ['word', 'chaos', 'chaos', 'chaos', 'grid', 'grid', 'flow', 'flow', 'flow', 'ring'];
+    var mode = fix ? modes[this.secI || 0] : 'word';
+    if (fix && this.secI === 3) mode = this.tfp > 0.5 ? 'grid' : 'chaos';
+    if (mode !== this.mode) this.setMode(mode);
+    var hr = this.hero.getBoundingClientRect(), covered = fix && br.top <= 0 && br.bottom >= vh;
+    if (this.W && !covered && (fix || (hr.bottom > 0 && hr.top < vh))) {
+      var ctx = this.ctx, W = this.W, H = this.H, P = this.P, R2 = 16900, i, p, cx = W / 2, cy = H / 2, vel = 0, kick = 0, st = 0;
+      this.oy = (fix && mode === 'word') ? -sy * 0.55 : this.oy * 0.86;
+      this.al += ((mode === 'word' ? 1 : 0.4) - this.al) * 0.06;
+      var mx = this.mouse.x, my = this.mouse.y - this.oy;
+      if (mode === 'word' && !this.reduce && ts - this.lastSwap > 5200) { if (this.lastSwap) { this.wi++; this.setWord(true); } this.lastSwap = ts; }
+      ctx.clearRect(0, 0, W, H);
+      for (i = 0; i < P.length; i++) {
+        p = P[i];
+        if (this.reduce) { if (p.t) { p.x = p.tx; p.y = p.ty; } continue; }
+        if (mode === 'flow') { p.vx += (p.sp * (1.6 + Math.abs(vel) * 0.08) - p.vx) * 0.06; p.vy += (p.ly - p.y) * 0.02; if (p.x > W + 10) p.x = -10; }
+        else if (mode === 'ring') { var an = p.ra + ts * 0.00022 * p.dir; p.vx += (cx + Math.cos(an) * p.rr - p.x) * 0.02; p.vy += (cy + Math.sin(an) * p.rr - p.y) * 0.02; }
+        else if (p.t) { p.vx += (p.tx - p.x) * 0.03; p.vy += (p.ty - p.y) * 0.03; }
+        else {
+          var ac = mode === 'chaos' ? 0.14 : 0.03;
+          p.vx += Math.cos(p.a + ts * 0.0003) * ac; p.vy += Math.sin(p.a * 1.7 + ts * 0.00023) * ac;
+          if (p.x < 0) p.x += W; else if (p.x > W) p.x -= W; if (p.y < 0) p.y += H; else if (p.y > H) p.y -= H;
+        }
+        p.vy += vel * kick * p.s;
+        var dx = p.x - mx, dy = p.y - my, d2 = dx * dx + dy * dy;
+        if (d2 < R2) { var d = Math.sqrt(d2) || 1, f = (1 - d2 / R2) * 2.2; p.vx += dx / d * f; p.vy += dy / d * f; }
+        var k = mode === 'flow' ? 0.95 : mode === 'ring' ? 0.86 : p.t ? 0.8 : 0.97; p.vx *= k; p.vy *= k; p.x += p.vx; p.y += p.vy;
+      }
+      ctx.save(); ctx.globalAlpha = this.al; ctx.translate(0, this.oy);
+      ctx.fillStyle = '#F2EFE9';
+      for (i = 0; i < P.length; i++) { p = P[i]; if (!p.hot) ctx.fillRect(p.x, p.y, p.s, p.s + st); }
+      ctx.fillStyle = this.props.accent || '#E5432A';
+      for (i = 0; i < P.length; i++) { p = P[i]; if (p.hot) ctx.fillRect(p.x, p.y, p.s, p.s + st); }
+      ctx.restore();
+    }
+    if (!this.reduce) this.raf = requestAnimationFrame(function (t) { self.frame(t); });
+  }
+  setState(patch) {
+    var SN = ['TOP', 'MANIFESTO', 'POSITION', 'TRANSFORM', 'SERVICE', 'WORKS', 'WHY GLYCE', 'FLOW', 'FAQ', 'CONTACT'];
+    for (var k in patch) this.state[k] = patch[k];
+    if ('label' in patch) { var l = document.querySelector('[data-label]'); if (l) l.textContent = this.state.label; }
+    if ('sec' in patch) {
+      var a = document.querySelector('[data-secno]'), b = document.querySelector('[data-secname]');
+      if (a) a.textContent = ('0' + this.state.sec).slice(-2) + ' / 09';
+      if (b) b.textContent = SN[this.state.sec];
+    }
+  }
+  }
+  function start() { new Lp().componentDidMount(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+</script>
+</body>
+</html>
