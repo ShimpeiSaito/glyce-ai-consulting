@@ -10,7 +10,7 @@
 - `robots.txt` / `sitemap.xml` … 検索エンジン向け
 - `favicon.svg` / `assets/icon-*.png` … タブとホーム画面のアイコン
 - `assets/og.jpg` … SNS でシェアしたときの画像（1200×630）
-- `assets/analytics.js` … Google アナリティクス 4（`GA_MEASUREMENT_ID` に測定IDを入れると計測開始）
+- `assets/analytics.js` … Google アナリティクス 4（測定ID G-YLS6HS4WT1・GA のアカウント「Rimoru」内のプロパティ「GLYCE AIコンサルティング LP」）
 - `assets/img/*.jpg` … 写真
 
 ## 写真の差し替え
