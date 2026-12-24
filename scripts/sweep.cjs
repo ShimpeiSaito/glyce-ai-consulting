@@ -13,7 +13,8 @@ const widths = (process.argv[3] || '280,320,340,360,375,390,414,430,480,560,600,
     g.on('response', (r) => { if (r.status() >= 400) errs.push(r.status() + ': ' + r.url()); });
     await g.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: reduce ? 'reduce' : 'no-preference' }]);
     await g.setViewport({ width: W, height: 900, isMobile: W < 768, hasTouch: W < 768, deviceScaleFactor: 1 });
-    await g.goto(url, { waitUntil: 'networkidle2', timeout: 60000 });
+    // Mac が混んでいると networkidle まで待てないことがあるので load で進み、時間切れの幅は記録して次へ
+    try { await g.goto(url, { waitUntil: 'load', timeout: 120000 }); } catch (e) { issues.push([W + (reduce ? ' (reduced)' : ''), ['読み込みが時間切れ: ' + e.message.slice(0, 60)]]); await g.close(); continue; }
     await g.evaluate(async () => { await document.fonts.ready; const H = document.documentElement.scrollHeight; for (let y = 0; y < H; y += 600) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 40)); } scrollTo(0, 0); await new Promise((r) => setTimeout(r, 600)); });
     const r = await g.evaluate(() => {
       const vw = document.documentElement.clientWidth, out = [];

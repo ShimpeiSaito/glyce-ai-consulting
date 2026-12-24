@@ -5,10 +5,13 @@ const out = [];
 for (const W of widths) {
   const f = document.createElement('iframe');
   f.style.cssText = `position:absolute;left:-99999px;top:0;width:${W}px;height:${height}px;border:0`;
-  await new Promise((r) => { f.onload = r; f.src = location.href.split('#')[0]; document.body.appendChild(f); });
+  // 画面外の WebView ではタイマーが間引かれて遅いので、読み込みは15秒で打ち切って次へ進む
+  const loaded = await Promise.race([new Promise((r) => { f.onload = () => r(true); f.src = location.href.split('#')[0]; document.body.appendChild(f); }), new Promise((r) => setTimeout(() => r(false), 15000))]);
+  if (!loaded) { out.push(W + ': 読み込みが15秒で終わらず'); f.remove(); continue; }
   const w = f.contentWindow, d = f.contentDocument;
   try { await Promise.race([d.fonts.ready, new Promise((r) => setTimeout(r, 4000))]); } catch (e) {}
-  const H = d.documentElement.scrollHeight; for (let y = 0; y < H; y += 700) { w.scrollTo(0, y); await new Promise((r) => setTimeout(r, 30)); } w.scrollTo(0, 0); await new Promise((r) => setTimeout(r, 500));
+  // 折り返しと幅はスクロールしなくても決まるので、スクロールはしない（画面外ではタイマーが遅く、全幅で数十分かかるため）
+  await new Promise((r) => setTimeout(r, 300));
   const vw = d.documentElement.clientWidth, res = [];
   if (d.documentElement.scrollWidth > vw + 1) res.push('page overflow ' + d.documentElement.scrollWidth + '>' + vw);
   const cs = (e) => w.getComputedStyle(e);
