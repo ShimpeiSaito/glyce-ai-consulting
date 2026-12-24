@@ -10,7 +10,10 @@
 - `robots.txt` / `sitemap.xml` … 検索エンジン向け
 - `favicon.svg` / `assets/icon-*.png` … タブとホーム画面のアイコン
 - `assets/og.jpg` … SNS でシェアしたときの画像（1200×630）
-- `assets/analytics.js` … Google アナリティクス 4（測定ID G-YLS6HS4WT1・GA のアカウント「Rimoru」内のプロパティ「GLYCE AIコンサルティング LP」）
+- `privacy.html` … プライバシーポリシー（GA4 と Google Fonts の利用、相談の受付先）
+- `assets/analytics.js` … Google アナリティクス 4（測定ID G-YLS6HS4WT1）。相談ボタンと LINE のクリックも計測
+- `tests/check.mjs` … 公開前の検査（依存なし）
+- `scripts/` … 全幅の崩れ検査（Chrome / Safari）と、文節の切れ目を入れる道具
 - `assets/img/*.jpg` … 写真
 
 ## 写真の差し替え
@@ -30,8 +33,11 @@
 ## DNS
 Cloudflare（glyce.jp）に `CNAME ai-consulting → shimpeisaito.github.io`（プロキシはオフ＝DNS only）。
 
-## 元のデザイン
-claude.ai のデザイン「GLYCE AIコンサルティング」（https://claude.ai/artifact/7q4Y6i4BHNybkyAaE5as3h）から書き出したものです。
-
-## 未対応
-- フッターに会社情報とプライバシーポリシーへのリンクがありません。
+## 直したら
+1. 文章を直したら、文節の切れ目を入れ直す（見出しや文の最後の行に1文字だけ落ちるのを防ぐため）。
+   BudouX が要る: `npm install budoux` した場所を NODE_PATH に渡して `node scripts/phrase_breaks.cjs`
+2. `node --test tests/check.mjs`（ヒーローとマニフェストは確定デザインなので、1文字でも変わると落ちる）
+3. 全幅の崩れ検査（重いので1つずつ）
+   - Chrome: `node scripts/sweep.cjs <URL>`（手元の Google Chrome と puppeteer-core を使う）
+   - Safari: `wk.swift`（WKWebView で開く小さな道具）に `scripts/sweep_wk.js` を渡す
+4. main に push すると数分で公開される。本番の画面で確かめる。
