@@ -97,6 +97,8 @@ summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:n
 section:not([data-hero]):not([data-man]) :is(h2,h3,summary,p){word-break:keep-all;overflow-wrap:anywhere}
 section:not([data-hero]):not([data-man]) :is(h2,h3,summary){text-wrap:balance}
 section:not([data-hero]):not([data-man]) :is(p,li,dd){text-wrap:pretty}
+/* 左下に固定の「09 / 09 — CONTACT」が、一番下でフッターの文字に重ならないよう場所を空ける（狭い画面では固定表示が無い） */
+@media(min-width:900px){footer{padding-bottom:88px!important}}
 /* サービスのカードは「→」と色の変化で押せるように見えるので、押すと相談へ進む */
 .sv>.sv-go{position:absolute;inset:0;z-index:2}.sv>.sv-go:focus-visible{outline:2px solid #F2EFE9;outline-offset:-4px}
 </style>

@@ -58,3 +58,4 @@ test('公開される README・ページに社内の情報を書かない（こ�
   const ng = new RegExp(['claude\\.ai/', process.env.NG_WORDS].filter(Boolean).join('|'), 'i');
   for (const f of ['README.md', ...pages, 'assets/analytics.js']) assert.ok(!ng.test(read(f)), f);
 });
+test('左下の固定表示がフッターの文字に重ならないよう、下に場所を空けている', () => { assert.match(idx, /@media\(min-width:900px\)\{footer\{padding-bottom:88px!important\}\}/); });
