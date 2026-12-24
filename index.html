@@ -92,6 +92,11 @@ summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:n
 @media (max-width:1023px){.flh{position:static!important}}
 @media (max-width:699px){[data-hero]{min-height:760px!important}[data-ind]{display:none!important}.org{padding:10px 6px!important;font-size:10px!important;letter-spacing:.04em!important}.cmph{display:none!important}.mtag{display:block}.cmr>div:first-child{flex-basis:100%!important;padding:20px 0 4px!important}.cmr>div+div{padding:8px 0!important}.cmr>div:last-child{padding-bottom:20px!important}}
 </style>
+<style>
+/* 見出し・文の最後の行に1文字だけ落ちるのを防ぐ（ヒーローとマニフェストは確定デザインのため対象外） */
+section:not([data-hero]):not([data-man]) :is(h2,h3,summary){text-wrap:balance;word-break:auto-phrase}
+section:not([data-hero]):not([data-man]) :is(p,li,dd){text-wrap:pretty}
+</style>
 </head>
 <body>
 <div data-root style="--gx: max(clamp(20px, 4vw, 56px), calc((100vw - 1360px) / 2)); --ac: #E5432A; overflow-x: clip; position: relative; isolation: isolate">
