@@ -8,7 +8,7 @@ let s = fs.readFileSync(file, 'utf8');
 const skip = [/<section id="top" data-hero[^>]*>[\s\S]*?<\/section>/, /<section[^>]*data-man[^>]*>[\s\S]*?<\/section>/, /<script>[\s\S]*?<\/script>/, /<style>[\s\S]*?<\/style>/, /<head>[\s\S]*?<\/head>/]
   .map((r) => { const m = s.match(r); return m ? [m.index, m.index + m[0].length] : null; }).filter(Boolean);
 // BudouX が1つの文節にまとめるが、狭い画面で1文字落ちになるもの
-const EXTRA = { 'AIコンサルティングです。': ['AIコンサルティング', 'です。'] };
+const EXTRA = { 'AIコンサルティングです。': ['AIコンサルティング', 'です。'], '運営しています': ['運営', 'しています'], '派遣できます': ['派遣', 'できます'] };
 let n = 0;
 s = s.replace(/<(h2|h3|summary|p)\b[^>]*>[\s\S]*?<\/\1>/g, (whole, tag, off) => {
   if (skip.some(([a, b]) => off >= a && off < b)) return whole;
